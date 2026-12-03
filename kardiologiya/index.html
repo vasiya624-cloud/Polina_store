@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b0d">
+  <title>Найдите кардиолога в Ташкенте — Nur Cardio</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Nur Cardio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 27S4 20.1 4 11.8C4 7.5 7.3 5 10.7 5c2.1 0 4.1 1.1 5.3 3 1.2-1.9 3.2-3 5.3-3C24.7 5 28 7.5 28 11.8 28 20.1 16 27 16 27Z"/></svg>
+        </span>
+        <span><b>nur</b>cardio</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#doctors">Врачи</a>
+        <a href="#clinics" class="active">Клиники</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+      </nav>
+      <div class="header-actions">
+        <button class="city" type="button"><span>⌖</span> Ташкент</button>
+        <a class="call-button" href="tel:+998712033003">Позвонить</a>
+      </div>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-hero">
+      <div class="hero-inner">
+        <nav class="breadcrumbs" aria-label="Навигация">
+          <a href="#top">Главная</a><span>→</span><span>Кардиология</span>
+        </nav>
+        <div class="hero-copy">
+          <p class="eyebrow">Ваше здоровье в надежных руках</p>
+          <h1>Кардиологи<br><em>в Ташкенте</em></h1>
+          <p class="hero-description">Сравните клиники, проверьте опыт врачей и запишитесь на удобное время.</p>
+        </div>
+        <div class="hero-visual hero-heart-visual" role="img" aria-label="Анатомическая иллюстрация сердца">
+          <div class="heart-orbit orbit-outer"></div>
+          <div class="heart-orbit orbit-inner"></div>
+          <div class="heart-glass">
+            <svg class="anatomical-heart" viewBox="0 0 220 220" aria-hidden="true">
+              <defs>
+                <linearGradient id="myocardium" x1="54" y1="78" x2="168" y2="204" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#ff9b9b"/>
+                  <stop offset=".38" stop-color="#e94e80"/>
+                  <stop offset=".76" stop-color="#b92b70"/>
+                  <stop offset="1" stop-color="#6039a4"/>
+                </linearGradient>
+                <radialGradient id="muscle-light" cx="37%" cy="20%" r="83%">
+                  <stop stop-color="#fff" stop-opacity=".48"/>
+                  <stop offset=".5" stop-color="#ffb5ce" stop-opacity=".12"/>
+                  <stop offset="1" stop-color="#42126d" stop-opacity=".34"/>
+                </radialGradient>
+                <linearGradient id="atrium-shade" x1="58" y1="89" x2="159" y2="145" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#ffb1b2" stop-opacity=".8"/>
+                  <stop offset="1" stop-color="#8f205f" stop-opacity=".3"/>
+                </linearGradient>
+                <linearGradient id="arterial-blood" x1="93" y1="18" x2="157" y2="92" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#ffb28e"/>
+                  <stop offset="1" stop-color="#ff5c83"/>
+                </linearGradient>
+                <linearGradient id="venous-blood" x1="69" y1="10" x2="171" y2="214" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#75f4ff"/>
+                  <stop offset="1" stop-color="#5572ff"/>
+                </linearGradient>
+                <linearGradient id="coronary-blood" x1="63" y1="112" x2="165" y2="170" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#ffe4c5"/>
+                  <stop offset="1" stop-color="#8ef8ff"/>
+                </linearGradient>
+                <filter id="anatomy-glow" x="-40%" y="-40%" width="180%" height="180%">
+                  <feGaussianBlur stdDeviation="2.4" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <g class="heart-vessel">
+                <path d="M73 8c-5 24-5 50 7 76m11 88c-8 15-6 29 3 42" stroke="url(#venous-blood)" stroke-width="15"/>
+                <path d="M111 101c7-17 23-26 41-23 14 2 24 11 27 24m-31-23c2-13 11-23 23-28" stroke="url(#venous-blood)" stroke-width="15"/>
+                <path d="M105 90c-8-15-12-27-9-43 4-20 21-31 39-25 17 6 22 24 13 39l-13 19" stroke="url(#arterial-blood)" stroke-width="17"/>
+                <path d="M100 37c-3-10-2-19 2-28m13 14c0-9 2-15 6-21m10 22c3-8 7-13 13-17" stroke="url(#arterial-blood)" stroke-width="8"/>
+                <path d="M108 101c6-11 17-17 29-19" stroke="#fff" stroke-opacity=".55" stroke-linecap="round" stroke-width="2"/>
+              </g>
+              <path class="heart-shape" d="M109 84c-14-12-34-16-49-7C44 86 39 105 44 126c6 27 25 49 45 65 9 8 17 14 23 19 11-11 25-19 39-30 20-16 37-36 43-59 6-22 1-43-15-54-16-12-38-10-55 3l-12 11Z" fill="url(#myocardium)" stroke="#ffd6ed" stroke-opacity=".84" stroke-width="2.5"/>
+              <path d="M109 84c-14-12-34-16-49-7C44 86 39 105 44 126c6 27 25 49 45 65 9 8 17 14 23 19 11-11 25-19 39-30 20-16 37-36 43-59 6-22 1-43-15-54-16-12-38-10-55 3l-12 11Z" fill="url(#muscle-light)" opacity=".88"/>
+              <path d="M52 119c8-19 25-28 43-23 8 2 14 7 19 14 10-9 22-13 34-10 15 3 26 14 30 29-8-8-19-12-29-11-12 1-22 7-31 16-8-9-18-14-29-14-14 0-27 6-37 18Z" fill="url(#atrium-shade)" opacity=".58"/>
+              <path d="M61 124c10-9 22-12 34-9m20 1c13-9 28-11 41-5" fill="none" stroke="#ffd6ed" stroke-opacity=".4" stroke-linecap="round" stroke-width="2"/>
+              <path d="M110 109c-1 26 5 54 3 82" fill="none" stroke="#6f205f" stroke-opacity=".38" stroke-linecap="round" stroke-width="3"/>
+              <path d="M63 101c8-12 20-17 32-14" fill="none" stroke="#fff" stroke-opacity=".28" stroke-linecap="round" stroke-width="4"/>
+              <g class="coronary-vessels" fill="none" stroke="url(#coronary-blood)" stroke-linecap="round" stroke-linejoin="round" filter="url(#anatomy-glow)">
+                <path d="M105 105c-14 3-23 14-22 27 1 11 9 18 17 25m-17-25c-12-3-20 2-25 12" stroke-width="4"/>
+                <path d="M111 105c16 4 25 15 23 29-2 12-10 21-19 31m19-31c11-4 19 1 24 10" stroke-width="4"/>
+                <path d="M108 108c4 12 5 25 2 38" stroke-width="2.5" opacity=".8"/>
+              </g>
+            </svg>
+          </div>
+          <span class="heart-star star-one" aria-hidden="true">✦</span>
+          <span class="heart-star star-two" aria-hidden="true">✧</span>
+          <span class="heart-caption">Здоровье сердца<br><b>в центре внимания</b></span>
+        </div>
+        <form class="search-box" role="search">
+          <label>
+            <span>Врач или клиника</span>
+            <input type="search" placeholder="Например, кардиолог" aria-label="Врач или клиника">
+          </label>
+          <label>
+            <span>Район</span>
+            <select aria-label="Район">
+              <option value="all">Все районы</option>
+              <option value="yunusabad">Юнусабад</option>
+              <option value="mirzo-ulegbek">Мирзо-Улугбек</option>
+              <option value="almazar">Алмазар</option>
+              <option value="yashnabad">Яшнабад</option>
+            </select>
+          </label>
+          <button type="submit">Найти <span>→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section doctors-section" id="doctors">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p>Top mutaxassislar</p>
+          <h2>Toshkentdagi tanlangan kardiologlar</h2>
+        </div>
+        <div class="doctor-search">
+          <input type="search" id="doctor-search-input" placeholder="Shifokor ismi yoki mutaxassislikni izlash">
+          <button type="button" id="doctor-search-button">Izlash</button>
+        </div>
+        <p class="doctor-image-note">Suratlar Unsplash’dan olingan tasviriy portretlar bo‘lib, aynan shu shifokorlarning haqiqiy fotosuratlari emas.</p>
+        <div class="doctor-grid">
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Интервенционный кардиолог</span>
+              <h3>Сабиров Сардорбек Илхомбаевич</h3>
+              <p class="doctor-meta"><b>13 лет</b> стажа · <b>5.0</b> ★</p>
+              <p>Лечение заболеваний сердечно-сосудистой системы</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Электрофизиолог, аритмолог</span>
+              <h3>Сабиров Аскар Уктамович</h3>
+              <p class="doctor-meta"><b>20 лет</b> стажа · <b>4.9</b> ★</p>
+              <p>Диагностика и лечение нарушений сердечного ритма</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Кардиолог высшей категории</span>
+              <h3>Ибрагимова Феруза Юсуповна</h3>
+              <p class="doctor-meta"><b>30 лет</b> стажа · <b>4.9</b> ★</p>
+              <p>Профилактика и лечение гипертонии и ишемии</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Кардиолог</span>
+              <h3>Таджикулов Бобир Хасанович</h3>
+              <p class="doctor-meta"><b>11 лет</b> стажа · <b>5.0</b> ★</p>
+              <p>Консультация и комплексная диагностика сердца</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Кардиолог, терапевт</span>
+              <h3>Абдумуталова Манзура Абдулазизовна</h3>
+              <p class="doctor-meta"><b>46 лет</b> стажа · <b>4.8</b> ★</p>
+              <p>Терапия и профилактика сердечно-сосудистых заболеваний</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+          <article class="doctor-profile">
+            <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=600&q=80" alt="Tasviriy shifokor portreti, shaxsiy surat emas">
+            <div class="doctor-profile-body">
+              <span class="doctor-specialty">Кардиолог высшей категории</span>
+              <h3>Мясник Владимир Борисович</h3>
+              <p class="doctor-meta"><b>34 года</b> стажа · <b>5.0</b> ★</p>
+              <p>Кардиология, ЭКГ и индивидуальная профилактика</p>
+              <a href="#booking" class="profile-link">Кабулга yozilish →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p>Kardiologiya xizmatlari</p>
+          <h2>Qulay tekshiruv va diagnostika</h2>
+        </div>
+        <div class="service-grid">
+          <a href="#clinics" class="service-card"><span>01</span><h3>Кardiolog ko'rigi</h3><p>Shikoyatlar bo‘yicha konsultatsiya</p></a>
+          <a href="#clinics" class="service-card"><span>02</span><h3>EKG</h3><p>Yurak ritmini tekshirish</p></a>
+          <a href="#clinics" class="service-card"><span>03</span><h3>Ekokardiografiya</h3><p>Yurak tuzilishini o‘rganish</p></a>
+          <a href="#clinics" class="service-card"><span>04</span><h3>Xolter monitori</h3><p>Kunlik yurak ritmi monitoringi</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-inner about-inner">
+        <div>
+          <p class="section-kicker">Nur Cardio haqida</p>
+          <div class="about-promise">
+            <span>КАРДИОЛОГИЯ В ТАШКЕНТЕ</span>
+            <strong>Забота о сердце начинается с выбора</strong>
+          </div>
+          <h2>Shifokorni tanlashni oson va shaffof qilamiz</h2>
+        </div>
+        <p>Nur Cardio — Toshkentdagi kardiologiya klinikalarini bir joyda solishtirish, mutaxassis tajribasini ko‘rish va qulay vaqtni tanlash uchun xizmat qiladi.</p>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="section-inner booking-inner">
+        <div>
+          <p>Onlayn yozilish</p>
+          <h2>Qabulga yoziling</h2>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <input type="text" name="name" placeholder="Ismingiz" required>
+          <input type="tel" name="phone" placeholder="+998 __ ___ __ __" required>
+          <select name="specialist">
+            <option>Кардиолог</option>
+            <option>Интервенционный кардиолог</option>
+            <option>Электрофизиолог</option>
+          </select>
+          <button type="submit">Yozilish <span>→</span></button>
+        </form>
+        <p class="booking-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="content" id="clinics">
+      <div class="content-inner">
+        <aside class="filters">
+          <div class="filter-title">
+            <h2>Фильтры</h2>
+            <button type="button">Сбросить</button>
+          </div>
+          <fieldset>
+            <legend>Направление</legend>
+            <label><input type="checkbox" value="consultation"> Консультация <b>357</b></label>
+            <label><input type="checkbox" value="ekg"> ЭКГ <b>184</b></label>
+            <label><input type="checkbox" value="echo"> Эхокардиография <b>121</b></label>
+            <label><input type="checkbox" value="holter"> Холтер <b>96</b></label>
+          </fieldset>
+          <fieldset>
+            <legend>Пол врача</legend>
+            <label><input type="checkbox" value="male"> Мужчина <b>223</b></label>
+            <label><input type="checkbox" value="female"> Женщина <b>134</b></label>
+          </fieldset>
+          <fieldset>
+            <legend>Удобства</legend>
+            <label><input type="checkbox" value="online"> Запись онлайн</label>
+            <label><input type="checkbox" value="today"> Прием сегодня</label>
+            <label><input type="checkbox" value="24h"> Круглосуточно</label>
+          </fieldset>
+        </aside>
+
+        <div class="results">
+          <div class="results-head">
+            <div>
+              <p class="results-count">Найдено 3 клиники</p>
+              <h2>Клиники и кардиологи</h2>
+            </div>
+            <button class="sort" type="button">Сначала популярные <span>⌄</span></button>
+          </div>
+
+          <article class="clinic-card" data-district="almazar" data-services="consultation ekg echo" data-gender="male" data-features="online">
+            <div class="clinic-top">
+              <div class="clinic-logo">A</div>
+              <div class="clinic-name">
+                <div class="name-row">
+                  <h3>AKFA MEDLINE</h3>
+                  <span class="verified">✓ Проверено</span>
+                </div>
+                <p>Многопрофильный медицинский центр</p>
+              </div>
+              <div class="rating"><strong>5.0</strong><span>★</span><small>3 отзыва</small></div>
+            </div>
+            <div class="clinic-info">
+              <div class="info-item"><span>⌖</span><p><small>Адрес</small>ул. Кичик Халка йули, 5А</p></div>
+              <div class="info-item"><span>◷</span><p><small>Время работы</small>Пн–Пт: 08:30–17:00</p></div>
+              <div class="info-item"><span>☎</span><p><small>Телефон</small><a href="tel:+998712033003">+998 71 203 30 03</a></p></div>
+            </div>
+            <div class="specialists">
+              <p class="specialists-title">Специалисты</p>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar coral">СИ</span>
+                <span><strong>Сабиров Сардорбек И.</strong><small>Интервенционный кардиолог · 13 лет</small></span>
+              </a>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar teal">СА</span>
+                <span><strong>Сабиров Аскар У.</strong><small>Электрофизиолог · аритмолог</small></span>
+              </a>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar blue">ТБ</span>
+                <span><strong>Таджикулов Бобир Х.</strong><small>Кардиолог · 11 лет</small></span>
+              </a>
+            </div>
+            <div class="card-actions">
+              <a class="outline-button" href="#doctors">Все врачи <span>→</span></a>
+              <a class="primary-button" href="#booking">Записаться</a>
+            </div>
+          </article>
+
+          <article class="clinic-card" data-district="mirzo-ulegbek" data-services="consultation holter" data-gender="female" data-features="online">
+            <div class="clinic-top">
+              <div class="clinic-logo logo-green">Z</div>
+              <div class="clinic-name">
+                <div class="name-row">
+                  <h3>Ziyo Medline</h3>
+                  <span class="verified">✓ Проверено</span>
+                </div>
+                <p>Семейная клиника</p>
+              </div>
+              <div class="rating"><strong>4.9</strong><span>★</span><small>20 отзывов</small></div>
+            </div>
+            <div class="clinic-info">
+              <div class="info-item"><span>⌖</span><p><small>Адрес</small>ул. Паркент, 131</p></div>
+              <div class="info-item"><span>◷</span><p><small>Время работы</small>Пн–Сб: 08:00–20:00</p></div>
+              <div class="info-item"><span>☎</span><p><small>Телефон</small><a href="tel:+998781132789">+998 78 113 27 89</a></p></div>
+            </div>
+            <div class="specialists">
+              <p class="specialists-title">Специалисты</p>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar sand">АМ</span>
+                <span><strong>Абдумуталова Манзура А.</strong><small>Терапевт · кардиолог · 46 лет</small></span>
+              </a>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar lilac">ИФ</span>
+                <span><strong>Ибрагимова Феруза Ю.</strong><small>Кардиолог · 30 лет</small></span>
+              </a>
+            </div>
+            <div class="card-actions">
+              <a class="outline-button" href="#doctors">Все врачи <span>→</span></a>
+              <a class="primary-button" href="#booking">Записаться</a>
+            </div>
+          </article>
+
+          <article class="clinic-card" data-district="yashnabad" data-services="consultation ekg" data-gender="male" data-features="online">
+            <div class="clinic-top">
+              <div class="clinic-logo logo-blue">M</div>
+              <div class="clinic-name">
+                <div class="name-row">
+                  <h3>MDS Servis</h3>
+                  <span class="verified">✓ Проверено</span>
+                </div>
+                <p>Диагностический центр</p>
+              </div>
+              <div class="rating"><strong>4.8</strong><span>★</span><small>45 отзывов</small></div>
+            </div>
+            <div class="clinic-info">
+              <div class="info-item"><span>⌖</span><p><small>Адрес</small>ул. Боткина, 110/3</p></div>
+              <div class="info-item"><span>◷</span><p><small>Время работы</small>Пн–Сб: 08:30–17:00</p></div>
+              <div class="info-item"><span>☎</span><p><small>Телефон</small><a href="tel:+998781132562">+998 78 113 25 62</a></p></div>
+            </div>
+            <div class="specialists">
+              <p class="specialists-title">Специалисты</p>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar teal">МВ</span>
+                <span><strong>Мясник Владимир Б.</strong><small>Кардиолог · 34 года</small></span>
+              </a>
+              <a class="doctor" href="#booking">
+                <span class="doctor-avatar blue">ИИ</span>
+                <span><strong>Исламов Исламбек О.</strong><small>Кардиолог · 3 года</small></span>
+              </a>
+            </div>
+            <div class="card-actions">
+              <a class="outline-button" href="#doctors">Все врачи <span>→</span></a>
+              <a class="primary-button" href="#booking">Записаться</a>
+            </div>
+          </article>
+
+          <p class="empty-results" id="empty-results" hidden>По вашему запросу клиники не найдены. Измените условия поиска.</p>
+          <p class="pagination-note">Результаты каталога · 3 клиники</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const nav = document.querySelector(".nav");
+    const searchForm = document.querySelector(".search-box");
+    const searchInput = searchForm.querySelector("input");
+    const districtSelect = searchForm.querySelector("select");
+    const bookingForm = document.querySelector("#booking-form");
+    const clinicCards = [...document.querySelectorAll(".clinic-card")];
+    const resultsCount = document.querySelector(".results-count");
+    const emptyResults = document.querySelector("#empty-results");
+    const sortButton = document.querySelector(".sort");
+
+    menuButton.addEventListener("click", () => {
+      const open = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!open));
+      nav.classList.toggle("open", !open);
+    });
+
+    nav.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        nav.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (target) {
+          event.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      applyClinicFilters();
+      document.querySelector("#clinics").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.querySelector(".filter-title button").addEventListener("click", () => {
+      document.querySelectorAll(".filters input[type='checkbox']").forEach((checkbox) => {
+        checkbox.checked = false;
+      });
+      searchInput.value = "";
+      districtSelect.value = "all";
+      applyClinicFilters();
+    });
+
+    document.querySelectorAll(".filters input[type='checkbox']").forEach((checkbox) => {
+      checkbox.addEventListener("change", applyClinicFilters);
+    });
+
+    districtSelect.addEventListener("change", applyClinicFilters);
+    searchInput.addEventListener("input", applyClinicFilters);
+
+    let sortMode = 0;
+    sortButton.addEventListener("click", () => {
+      sortMode = (sortMode + 1) % 3;
+      const sortedCards = [...clinicCards];
+      if (sortMode === 1) {
+        sortedCards.sort((a, b) => Number(b.querySelector(".rating strong").textContent) - Number(a.querySelector(".rating strong").textContent));
+        sortButton.textContent = "Сначала высокий рейтинг ⌄";
+      } else if (sortMode === 2) {
+        sortedCards.sort((a, b) => a.querySelector(".clinic-name h3").textContent.localeCompare(b.querySelector(".clinic-name h3").textContent, "ru"));
+        sortButton.textContent = "По названию А–Я ⌄";
+      } else {
+        sortedCards.forEach((card) => card.parentElement.append(card));
+        sortButton.textContent = "Сначала популярные ⌄";
+        return;
+      }
+      sortedCards.forEach((card) => card.parentElement.append(card));
+    });
+
+    document.querySelector(".city").addEventListener("click", () => {
+      document.querySelector(".search-box").scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    bookingForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const status = document.querySelector(".booking-status");
+      status.textContent = "Это демонстрационная форма и она не отправляет заявку. Для записи позвоните: +998 71 203 30 03.";
+    });
+
+    const doctorSearchInput = document.querySelector("#doctor-search-input");
+    const doctorSearchButton = document.querySelector("#doctor-search-button");
+    const doctorProfiles = document.querySelectorAll(".doctor-profile");
+
+    function filterDoctors() {
+      const query = doctorSearchInput.value.trim().toLowerCase();
+      doctorProfiles.forEach((profile) => {
+        profile.hidden = query && !profile.textContent.toLowerCase().includes(query);
+      });
+    }
+
+    doctorSearchButton.addEventListener("click", filterDoctors);
+    doctorSearchInput.addEventListener("input", filterDoctors);
+
+    function applyClinicFilters() {
+      const query = searchInput.value.trim().toLocaleLowerCase();
+      const district = districtSelect.value;
+      const groups = [...document.querySelectorAll(".filters fieldset")];
+      const visibleCount = clinicCards.reduce((count, card) => {
+        const textMatches = !query || card.textContent.toLocaleLowerCase().includes(query);
+        const districtMatches = district === "all" || card.dataset.district === district;
+        const otherFiltersMatch = groups.every((group) => {
+          const selected = [...group.querySelectorAll("input:checked")];
+          if (!selected.length) return true;
+          return selected.some((checkbox) => {
+            const value = checkbox.value;
+            if (value === "male" || value === "female") return card.dataset.gender === value;
+            if (value === "online" || value === "today" || value === "24h") {
+              return card.dataset.features.split(" ").includes(value);
+            }
+            return card.dataset.services.split(" ").includes(value);
+          });
+        });
+        card.hidden = !(textMatches && districtMatches && otherFiltersMatch);
+        return count + Number(!card.hidden);
+      }, 0);
+
+      const clinicWord = visibleCount === 1 ? "клиника" : visibleCount > 1 && visibleCount < 5 ? "клиники" : "клиник";
+      resultsCount.textContent = `Найдено ${visibleCount} ${clinicWord}`;
+      emptyResults.hidden = visibleCount > 0;
+    }
+  </script>
+</body>
+</html>

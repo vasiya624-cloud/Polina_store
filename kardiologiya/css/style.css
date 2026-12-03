@@ -1,0 +1,1429 @@
+:root {
+  --ink: #183536;
+  --green: #123a3a;
+  --mint: #dcece7;
+  --coral: #ef8d78;
+  --cream: #f6f3ec;
+  --paper: #ffffff;
+  --line: #dde6e3;
+  --muted: #71807c;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #f7f9f8;
+  color: var(--ink);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
+a { color: inherit; }
+button, input, select { font: inherit; }
+
+.header {
+  position: relative;
+  z-index: 20;
+  height: 78px;
+  border-bottom: 1px solid rgb(18 58 58 / 8%);
+  background: #fff;
+}
+.header-inner {
+  max-width: 1240px;
+  height: 100%;
+  margin: auto;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--green);
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -.7px;
+  text-decoration: none;
+}
+.brand b { color: #e87e69; }
+.brand-mark {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--green);
+}
+.brand-mark svg { width: 21px; fill: none; stroke: #fff; stroke-width: 1.8; }
+.nav { display: flex; align-items: center; gap: 30px; height: 100%; }
+.nav a {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 3px solid transparent;
+  color: #61716e;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.nav a.active, .nav a:hover { border-bottom-color: var(--coral); color: var(--green); }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.city {
+  height: 42px;
+  border: 0;
+  background: transparent;
+  color: #61716e;
+  cursor: pointer;
+  font-weight: 650;
+}
+.city span { color: var(--coral); margin-right: 4px; }
+.call-button {
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 18px;
+  border-radius: 3px;
+  background: var(--green);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.menu-button { display: none; border: 0; background: none; color: var(--green); font-size: 23px; }
+
+.search-hero {
+  position: relative;
+  min-height: 370px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 30%, rgb(239 141 120 / 22%) 0 90px, transparent 91px),
+    linear-gradient(135deg, #f0eee6 0%, #edf4f1 68%, #d8ebe5 100%);
+}
+.search-hero::after {
+  position: absolute;
+  right: 7%;
+  bottom: -175px;
+  width: 410px;
+  height: 410px;
+  border: 1px solid rgb(18 58 58 / 12%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 48px rgb(18 58 58 / 3%), 0 0 0 96px rgb(18 58 58 / 2%);
+  content: "";
+}
+.hero-inner { position: relative; z-index: 2; max-width: 1240px; margin: auto; padding: 18px 28px 42px; }
+.breadcrumbs { display: flex; align-items: center; gap: 8px; color: #83918d; font-size: 12px; }
+.breadcrumbs a { color: #5d7772; text-decoration: none; }
+.hero-copy { margin-top: 35px; max-width: 620px; }
+.eyebrow {
+  margin: 0 0 12px;
+  color: #df806e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.hero-copy h1 {
+  margin: 0;
+  color: var(--green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52px;
+  line-height: .98;
+  letter-spacing: -2.5px;
+  font-weight: 700;
+}
+.hero-copy h1 em { color: #d98270; font-weight: 400; }
+.hero-description { max-width: 480px; margin: 18px 0 0; color: #687d78; }
+.search-box {
+  position: absolute;
+  z-index: 3;
+  right: 28px;
+  bottom: -38px;
+  width: 530px;
+  height: 76px;
+  display: grid;
+  grid-template-columns: 1.3fr .85fr 110px;
+  align-items: stretch;
+  border: 1px solid rgb(18 58 58 / 8%);
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 18px 40px rgb(42 70 64 / 12%);
+}
+.search-box label {
+  display: grid;
+  align-content: center;
+  padding: 0 18px;
+  border-right: 1px solid var(--line);
+}
+.search-box label span { color: #97a49f; font-size: 10px; font-weight: 800; text-transform: uppercase; }
+.search-box input, .search-box select {
+  width: 100%;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--ink);
+}
+.search-box select { appearance: none; background: linear-gradient(45deg, transparent 50%, #82918d 50%) calc(100% - 7px) 13px/5px 5px no-repeat; }
+.search-box button {
+  margin: 10px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--coral);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+}
+.search-box button span { margin-left: 5px; }
+
+.content { padding: 72px 0 55px; }
+.content-inner { max-width: 1240px; margin: auto; padding: 0 28px; display: grid; grid-template-columns: 220px 1fr; gap: 28px; }
+.filters {
+  height: max-content;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fff;
+}
+.filter-title { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.filter-title h2 { margin: 0; font-size: 17px; }
+.filter-title button { border: 0; background: none; color: var(--coral); cursor: pointer; font-size: 11px; }
+.filters fieldset { margin: 0; padding: 14px 0 10px; border: 0; border-top: 1px solid #edf1ef; }
+.filters legend { width: 100%; margin-bottom: 8px; color: #415653; font-size: 12px; font-weight: 800; }
+.filters label { display: flex; align-items: center; gap: 8px; margin: 8px 0; color: #75837f; font-size: 12px; }
+.filters label b { margin-left: auto; color: #abb5b1; font-weight: 500; }
+.filters input { accent-color: var(--coral); }
+.results { min-width: 0; }
+.results-head { height: 56px; display: flex; justify-content: space-between; align-items: flex-start; }
+.results-count { margin: 0 0 2px; color: #91a09c; font-size: 11px; }
+.results-head h2 { margin: 0; font-family: Georgia, serif; font-size: 25px; }
+.sort { height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 3px; background: #fff; color: #667773; cursor: pointer; font-size: 12px; }
+.sort span { margin-left: 8px; }
+
+.clinic-card {
+  margin-bottom: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgb(50 77 70 / 4%);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.clinic-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgb(50 77 70 / 9%); }
+.clinic-top {
+  min-height: 88px;
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid #edf1ef;
+}
+.clinic-logo {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #e9f0ed;
+  color: #6c8580;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+.logo-green { background: #dfece6; color: #4d7e70; }
+.logo-blue { background: #e3edf1; color: #5a7d8c; }
+.name-row { display: flex; align-items: center; gap: 9px; }
+.clinic-name h3 { margin: 0; color: var(--green); font-size: 18px; }
+.clinic-name p { margin: 3px 0 0; color: #91a09c; font-size: 12px; }
+.verified { padding: 3px 7px; border-radius: 10px; background: #edf5f1; color: #62947f; font-size: 9px; font-weight: 800; }
+.rating { display: grid; grid-template-columns: auto auto; align-items: center; column-gap: 4px; text-align: right; }
+.rating strong { font-size: 18px; }
+.rating span { color: #eaaa62; }
+.rating small { grid-column: 1 / -1; color: #94a29e; }
+
+.clinic-info {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr .9fr;
+  border-bottom: 1px solid #edf1ef;
+  background: #fbfcfb;
+}
+.info-item { min-width: 0; display: flex; align-items: center; gap: 9px; min-height: 68px; padding: 10px 18px; border-right: 1px solid #edf1ef; }
+.info-item:last-child { border-right: 0; }
+.info-item > span { width: 28px; height: 28px; flex: 0 0 28px; display: grid; place-items: center; border-radius: 50%; background: #eef4f1; color: #719087; font-size: 12px; }
+.info-item p { margin: 0; overflow: hidden; color: #536a65; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.info-item small { display: block; margin-bottom: 2px; color: #9aa8a4; font-size: 9px; }
+.info-item a { color: #536a65; text-decoration: none; }
+
+.specialists {
+  min-height: 98px;
+  display: grid;
+  grid-template-columns: 92px repeat(3, 1fr);
+  align-items: center;
+  gap: 8px;
+  padding: 13px 18px;
+}
+.specialists-title { color: #9aa8a4; font-size: 11px; }
+.doctor { min-width: 0; display: flex; align-items: center; gap: 8px; text-decoration: none; }
+.doctor-avatar {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 800;
+}
+.doctor-avatar.coral { background: #f3ded7; color: #a65e4d; }
+.doctor-avatar.teal { background: #dcebe6; color: #527d70; }
+.doctor-avatar.blue { background: #dde8ef; color: #5c7788; }
+.doctor-avatar.sand { background: #eee5d7; color: #80694c; }
+.doctor-avatar.lilac { background: #e7e1ef; color: #756783; }
+.doctor strong, .doctor small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.doctor strong { color: #3e5651; font-size: 11px; }
+.doctor small { margin-top: 2px; color: #94a29e; font-size: 9px; }
+.card-actions {
+  height: 64px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-top: 1px solid #edf1ef;
+}
+.outline-button, .primary-button {
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+.outline-button { min-width: 118px; border: 1px solid var(--line); color: #647773; }
+.outline-button span { margin-left: 8px; }
+.primary-button { min-width: 118px; background: var(--green); color: #fff; }
+
+.pagination { display: flex; justify-content: center; align-items: center; gap: 5px; margin-top: 24px; }
+.pagination a, .pagination span {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+  color: #71817d;
+  font-size: 12px;
+  text-decoration: none;
+}
+.pagination a.current { border-color: var(--green); background: var(--green); color: #fff; }
+.pagination a.disabled { color: #b5bfbc; }
+
+.section { scroll-margin-top: 20px; padding: 82px 0; }
+.section-inner { max-width: 1240px; margin: auto; padding: 0 28px; }
+.section-heading { margin-bottom: 28px; }
+.section-heading p, .section-kicker {
+  margin: 0 0 8px;
+  color: var(--coral);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+.section-heading h2, .about-inner h2, .booking-inner h2 {
+  margin: 0;
+  color: var(--green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+.doctors-section { background: #fff; }
+.doctor-search { display: flex; max-width: 620px; margin: -8px 0 24px; }
+.doctor-search input { height: 48px; flex: 1; min-width: 0; border: 1px solid var(--line); border-right: 0; border-radius: 4px 0 0 4px; padding: 0 14px; outline: none; color: var(--ink); }
+.doctor-search input:focus { border-color: var(--coral); }
+.doctor-search button { width: 100px; border: 0; border-radius: 0 4px 4px 0; background: var(--green); color: #fff; cursor: pointer; font-weight: 800; }
+.doctor-grid, .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.doctor-profile, .service-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfcfb;
+  text-decoration: none;
+}
+.doctor-profile { overflow: hidden; background: #fff; }
+.doctor-profile > img { width: 100%; height: 210px; display: block; object-fit: cover; object-position: top center; background: #edf3f0; }
+.doctor-profile-body { padding: 18px 20px 20px; }
+.doctor-specialty { color: #d97866; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; }
+.doctor-profile h3 { min-height: 44px; margin: 7px 0 5px; font-size: 16px; }
+.doctor-profile p { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+.doctor-profile .doctor-meta { color: #6d7e7a; }
+.doctor-profile .doctor-meta b { color: var(--green); }
+.profile-link { color: var(--coral); font-size: 12px; font-weight: 800; text-decoration: none; }
+.services-section { background: #eef4f1; }
+.service-grid { grid-template-columns: repeat(4, 1fr); }
+.service-card { min-height: 170px; padding: 22px; transition: transform .2s ease, background .2s ease; }
+.service-card:hover { transform: translateY(-4px); background: #fff; }
+.service-card > span { color: var(--coral); font-family: Georgia, serif; font-size: 24px; }
+.service-card h3 { margin: 38px 0 5px; font-size: 16px; }
+.service-card p { margin: 0; color: var(--muted); font-size: 12px; }
+.about-section { background: var(--green); color: #fff; }
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 50px; }
+.about-inner h2 { color: #fff; }
+.about-inner > p { max-width: 520px; margin: 0 0 4px; color: #cadbd6; }
+.about-promise {
+  display: grid;
+  justify-items: start;
+  gap: 5px;
+  margin: 14px 0 18px;
+}
+.about-promise span { color: #ff8e96; font-size: 9px; font-weight: 800; letter-spacing: 1.2px; }
+.about-promise strong { color: #ffe4e5; font-family: Georgia, "Times New Roman", serif; font-size: 18px; font-weight: 500; }
+.booking-section { scroll-margin-top: 20px; padding: 62px 0; background: #f1eae2; }
+.booking-inner { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 30px; }
+.booking-inner > div > p { margin: 0 0 5px; color: var(--coral); font-size: 11px; font-weight: 800; text-transform: uppercase; }
+.booking-form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 8px; }
+.booking-form input, .booking-form select {
+  height: 48px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+  padding: 0 12px;
+  outline: none;
+  color: var(--ink);
+}
+.booking-form button {
+  height: 48px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--green);
+  color: #fff;
+  padding: 0 16px;
+  cursor: pointer;
+  font-weight: 800;
+}
+.booking-status { grid-column: 2; min-height: 20px; margin: 0; color: #587b70; font-size: 12px; }
+
+@media (max-width: 950px) {
+  .header-inner { gap: 20px; }
+  .nav { gap: 16px; }
+  .search-box { width: 470px; }
+  .content-inner { grid-template-columns: 190px 1fr; }
+  .specialists { grid-template-columns: 70px repeat(2, 1fr); }
+  .doctor:nth-of-type(4) { display: none; }
+}
+@media (max-width: 720px) {
+  .header { height: 66px; }
+  .header-inner { padding: 0 16px; }
+  .brand { font-size: 18px; }
+  .brand-mark { width: 35px; height: 35px; }
+  .nav {
+    position: absolute;
+    top: 66px;
+    right: 10px;
+    left: 10px;
+    height: auto;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 12px;
+    border: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 12px 24px rgb(18 58 58 / 12%);
+  }
+  .nav.open { display: flex; }
+  .nav a { height: 43px; border: 0; }
+  .header-actions { display: none; }
+  .menu-button { display: block; margin-left: auto; }
+  .search-hero { min-height: 390px; }
+  .hero-inner { padding: 14px 16px 80px; }
+  .hero-copy { margin-top: 38px; }
+  .hero-copy h1 { font-size: 40px; }
+  .search-hero::after { right: -220px; }
+  .search-box {
+    right: 16px;
+    bottom: -58px;
+    left: 16px;
+    width: auto;
+    height: 116px;
+    grid-template-columns: 1fr 100px;
+  }
+  .search-box label { height: 58px; }
+  .search-box label:nth-child(2) { border-right: 0; }
+  .search-box button { grid-column: 1 / -1; height: 38px; margin: 0 8px 8px; }
+  .content { padding-top: 82px; }
+  .content-inner { grid-template-columns: 1fr; padding: 0 12px; }
+  .filters { display: none; }
+  .results-head h2 { font-size: 21px; }
+  .sort { max-width: 130px; }
+  .clinic-top { grid-template-columns: 52px 1fr auto; padding: 10px; }
+  .clinic-logo { width: 52px; height: 52px; }
+  .verified { display: none; }
+  .clinic-info { grid-template-columns: 1fr; }
+  .info-item { min-height: 54px; border-right: 0; border-bottom: 1px solid #edf1ef; }
+  .info-item:last-child { border-bottom: 0; }
+  .specialists { grid-template-columns: 64px 1fr; }
+  .doctor { display: flex; }
+  .doctor:nth-of-type(n+3) { display: none; }
+  .card-actions { padding-inline: 10px; }
+  .outline-button, .primary-button { flex: 1; }
+  .section { padding: 58px 0; }
+  .section-inner { padding: 0 16px; }
+  .section-heading h2, .about-inner h2, .booking-inner h2 { font-size: 27px; }
+  .doctor-grid, .service-grid { grid-template-columns: 1fr; }
+  .service-card { min-height: 130px; }
+  .service-card h3 { margin-top: 22px; }
+  .about-inner { grid-template-columns: 1fr; gap: 18px; }
+  .booking-inner { grid-template-columns: 1fr; gap: 18px; }
+  .booking-form { grid-template-columns: 1fr; }
+  .booking-status { grid-column: 1; }
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #f4e9e9;
+  --green: #2a1014;
+  --mint: #35171c;
+  --coral: #ff4658;
+  --cream: #1b1012;
+  --paper: #211517;
+  --line: #46282d;
+  --muted: #b7a3a5;
+}
+body { background: #100b0d; color: var(--ink); }
+.header { border-color: #3a2024; background: #120d0f; box-shadow: 0 5px 25px rgb(0 0 0 / 28%); }
+.brand, .nav a, .city { color: #f4e9e9; }
+.brand-mark { background: linear-gradient(145deg, #f33b4e, #8e1729); box-shadow: 0 0 20px rgb(239 53 71 / 34%); }
+.nav a.active, .nav a:hover { color: #ff8c91; border-bottom-color: #f14958; }
+.call-button, .primary-button, .booking-form button, .doctor-search button { background: linear-gradient(115deg, #e33b4d, #a91f32); box-shadow: 0 5px 18px rgb(200 40 56 / 22%); }
+.search-hero {
+  background:
+    radial-gradient(ellipse at 82% 32%, rgb(205 32 54 / 32%), transparent 38%),
+    radial-gradient(ellipse at 12% 100%, rgb(145 24 42 / 27%), transparent 45%),
+    linear-gradient(120deg, #170b0e, #2b1016 58%, #170a0d);
+}
+.search-hero::after { border-color: rgb(255 102 112 / 13%); box-shadow: 0 0 0 48px rgb(255 102 112 / 3%), 0 0 0 96px rgb(255 102 112 / 2%); }
+.breadcrumbs, .breadcrumbs a, .hero-description { color: #c3afb1; }
+.hero-copy h1, .section-heading h2, .booking-inner h2 { color: #fff0ef; }
+.hero-copy h1 em, .eyebrow, .section-heading p, .section-kicker { color: #ff777e; }
+.search-box, .filters, .results-head, .sort, .clinic-card, .doctor-profile, .pagination a, .pagination span { border-color: #49272d; background: #1b1214; color: #f4e9e9; }
+.search-box label { border-color: #46272c; }
+.search-box input, .search-box select { color: #fff0ef; }
+.search-box input::placeholder { color: #917f82; }
+.search-box button { background: linear-gradient(120deg, #f0515d, #bb273b); box-shadow: 0 4px 18px rgb(227 59 77 / 22%); }
+.content, .doctors-section { background: #100b0d; }
+.services-section { background: #170e10; }
+.about-section { background: linear-gradient(115deg, #2c0d13, #47101b); }
+.booking-section { background: linear-gradient(120deg, #210c11, #3b1019); }
+.section-heading h2, .about-inner h2 { color: #fff0ef; }
+.clinic-top, .clinic-info, .card-actions { border-color: #42272c; }
+.info-item { border-color: #42272c; }
+.clinic-info { background: #171012; }
+.clinic-name h3, .rating strong, .info-item p, .info-item a, .doctor strong, .doctor-profile h3 { color: #f0dfdf; }
+.clinic-name p, .info-item small, .doctor small, .clinic-kind { color: #ad989b; }
+.clinic-logo, .info-item > span { background: #32191e; color: #ff8a90; }
+.logo-green { background: #2b1a1f; color: #ff8a90; }
+.logo-blue { background: #29171c; color: #ff8a90; }
+.verified { background: #32191e; color: #ff9398; }
+.clinic-card:hover, .doctor-profile:hover, .service-card:hover {
+  border-color: rgb(255 98 107 / 65%);
+  box-shadow: 0 10px 32px rgb(220 43 60 / 13%), 0 0 0 1px rgb(255 98 107 / 10%);
+}
+.doctor-profile > img { background: #26171a; }
+.doctor-profile-body { background: #1b1214; }
+.doctor-specialty, .profile-link, .filter-title button { color: #ff858b; }
+.doctor-meta, .doctor-profile p, .service-card p, .about-inner > p { color: #c0abad !important; }
+.doctor-meta b { color: #ff9a9e !important; }
+.service-card { border-color: #48282d; background: #211517; color: #f4e9e9; }
+.service-card h3 { color: #f7e9e9; }
+.booking-form input, .booking-form select, .doctor-search input, .filters select {
+  border-color: #4a2b30;
+  background: #170f11;
+  color: #f4e9e9;
+}
+.doctor-search input::placeholder, .booking-form input::placeholder { color: #988487; }
+.filters label, .filters legend, .filter-title h2, .results-head h2, .results-count, .sort { color: #ead9da; }
+.pagination a.current { border-color: #f04a59; background: #bb263a; }
+.outline-button { border-color: #593238; color: #f2dfe0; }
+.primary-button { color: #fff; }
+.rating span { color: #ffbd77; }
+.booking-status { color: #ff9a9e; }
+.pagination-note { margin: 18px 0 0; color: #a68f92; text-align: center; font-size: 12px; }
+.empty-results { padding: 25px; border: 1px solid #49272d; border-radius: 5px; background: #1b1214; color: #e8cfd1; text-align: center; }
+.empty-results[hidden] { display: none; }
+.filters input[type="checkbox"] { accent-color: #fa5965; }
+.booking-form input:focus, .booking-form select:focus, .doctor-search input:focus, .search-box input:focus, .search-box select:focus {
+  border-color: #ff717a;
+  box-shadow: 0 0 0 3px rgb(255 91 103 / 13%);
+}
+
+.call-button, .search-box button, .doctor-search button, .primary-button, .booking-form button,
+.outline-button, .sort, .city, .menu-button, .filter-title button, .pagination a, .service-card, .profile-link {
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .25s ease, transform .2s ease;
+}
+.call-button:hover, .search-box button:hover, .doctor-search button:hover, .primary-button:hover, .booking-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 11px rgb(255 83 96 / 65%), 0 0 28px rgb(214 43 59 / 30%);
+}
+button:hover { box-shadow: 0 0 15px rgb(255 83 96 / 24%); }
+.outline-button:hover, .sort:hover, .pagination a:hover, .service-card:hover {
+  border-color: #ff747d;
+  box-shadow: 0 0 18px rgb(239 59 75 / 20%);
+}
+.city:hover, .filter-title button:hover, .profile-link:hover { color: #ffadb0; text-shadow: 0 0 12px rgb(255 98 107 / 45%); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid #ff7b83;
+  outline-offset: 3px;
+}
+@keyframes soft-red-glow {
+  0%, 100% { box-shadow: 0 0 0 rgb(255 75 90 / 0%); }
+  50% { box-shadow: 0 0 21px rgb(255 63 81 / 27%); }
+}
+.primary-button, .call-button { animation: soft-red-glow 3.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 720px) {
+  .nav.open { border-color: #49272d; background: #1b1214; box-shadow: 0 12px 24px rgb(0 0 0 / 45%); }
+  .nav a { color: #f4e9e9; }
+}
+
+.header { position: sticky; top: 0; backdrop-filter: blur(14px); }
+.header-inner { max-width: 1300px; }
+.brand { letter-spacing: -.9px; }
+.brand-mark { width: 42px; height: 42px; }
+.search-hero {
+  min-height: 410px;
+  border-bottom: 1px solid rgb(255 93 106 / 12%);
+  isolation: isolate;
+}
+.search-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(rgb(255 255 255 / 2%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 2%) 1px, transparent 1px);
+  background-size: 44px 44px;
+  content: "";
+  mask-image: linear-gradient(90deg, transparent, #000 65%);
+  pointer-events: none;
+}
+.hero-inner { padding-top: 21px; }
+.hero-copy { position: relative; z-index: 2; margin-top: 43px; }
+.hero-copy h1 { font-size: clamp(54px, 6vw, 76px); text-shadow: 0 8px 36px rgb(0 0 0 / 32%); }
+.hero-description { max-width: 430px; line-height: 1.8; }
+.eyebrow::before {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #ff626f;
+  box-shadow: 0 0 12px #ff626f;
+  content: "";
+}
+.hero-visual {
+  position: absolute;
+  top: 67px;
+  right: 56px;
+  width: 345px;
+  height: 220px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.pulse-ring {
+  position: absolute;
+  width: 166px;
+  height: 166px;
+  border: 1px solid rgb(255 101 114 / 24%);
+  border-radius: 50%;
+}
+.pulse-ring-one { box-shadow: 0 0 55px rgb(227 51 71 / 12%), inset 0 0 45px rgb(227 51 71 / 8%); }
+.pulse-ring-two { width: 218px; height: 218px; border-color: rgb(255 101 114 / 12%); }
+.heart-symbol {
+  z-index: 1;
+  width: 132px;
+  height: 132px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 111 122 / 28%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, rgb(227 51 71 / 23%), rgb(25 12 15 / 78%) 72%);
+  box-shadow: 0 0 60px rgb(223 48 67 / 24%), inset 0 0 26px rgb(255 95 108 / 10%);
+}
+.heart-symbol svg { width: 92px; overflow: visible; }
+.heart-outline { fill: rgb(212 46 63 / 15%); stroke: #f15b68; stroke-width: 2.2; filter: drop-shadow(0 0 8px rgb(243 71 87 / 60%)); }
+.pulse-line { fill: none; stroke: #ffd7d9; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 5px #ff6a76); }
+.hero-visual-note {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 16px;
+  border: 1px solid rgb(255 130 140 / 22%);
+  border-radius: 7px;
+  background: rgb(25 14 17 / 88%);
+  box-shadow: 0 12px 36px rgb(0 0 0 / 28%);
+}
+.live-dot { width: 7px; height: 7px; flex: 0 0 7px; margin-top: 5px; border-radius: 50%; background: #ff5665; box-shadow: 0 0 12px #ff5665; }
+.hero-visual-note small, .hero-visual-note strong { display: block; }
+.hero-visual-note small { margin-bottom: 4px; color: #dc777e; font-size: 8px; font-weight: 800; letter-spacing: 1px; }
+.hero-visual-note strong { color: #f8e9e9; font-size: 12px; line-height: 1.5; }
+.search-box { border-radius: 9px; box-shadow: 0 20px 50px rgb(0 0 0 / 32%), 0 0 28px rgb(199 39 56 / 8%); }
+.search-box label:first-child { border-radius: 9px 0 0 9px; }
+.search-box button { border-radius: 5px; }
+.content-inner { gap: 24px; }
+.filters { position: sticky; top: 96px; border-radius: 9px; box-shadow: 0 12px 34px rgb(0 0 0 / 15%); }
+.clinic-card { position: relative; border-radius: 9px; box-shadow: 0 12px 34px rgb(0 0 0 / 16%); }
+.clinic-card::before {
+  position: absolute;
+  top: 0;
+  right: 18px;
+  left: 18px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(255 84 99 / 55%), transparent);
+  content: "";
+}
+.clinic-logo { border: 1px solid rgb(255 91 106 / 16%); border-radius: 10px; }
+.verified { border: 1px solid rgb(255 117 127 / 18%); }
+.rating strong { font-family: Georgia, serif; font-size: 21px; }
+.info-item > span { width: 32px; height: 32px; flex-basis: 32px; }
+.doctor-avatar { box-shadow: 0 0 15px rgb(255 88 102 / 9%); }
+.doctor-profile { border-radius: 9px; box-shadow: 0 12px 30px rgb(0 0 0 / 15%); }
+.doctor-profile > img { height: 230px; }
+.doctor-profile-body { min-height: 205px; }
+.service-card { border-radius: 9px; }
+.booking-form input, .booking-form select { border-radius: 5px; }
+.booking-form button, .doctor-search button { border-radius: 5px; }
+.section-heading h2, .about-inner h2, .booking-inner h2 { line-height: 1.15; }
+.call-button { border-radius: 5px; }
+@keyframes heart-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.035); }
+}
+.heart-symbol { animation: heart-pulse 3.2s ease-in-out infinite; }
+@media (max-width: 950px) {
+  .hero-visual { right: 12px; opacity: .8; }
+}
+@media (max-width: 720px) {
+  .hero-visual { top: 87px; right: -72px; width: 220px; height: 190px; opacity: .42; }
+  .pulse-ring-two { width: 180px; height: 180px; }
+  .pulse-ring-one { width: 140px; height: 140px; }
+  .heart-symbol { width: 110px; height: 110px; }
+  .heart-symbol svg { width: 77px; }
+  .hero-visual-note { display: none; }
+  .hero-copy { margin-top: 48px; }
+  .hero-copy h1 { font-size: 40px; }
+  .filters { position: static; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heart-symbol { animation: none; }
+}
+
+.header { border-bottom-color: rgb(255 107 119 / 13%); }
+.header-inner { gap: 30px; }
+.brand { gap: 11px; font-size: 22px; }
+.brand-mark { width: 43px; height: 43px; border: 1px solid rgb(255 210 214 / 23%); }
+.nav { gap: 7px; }
+.nav a {
+  height: 40px;
+  padding: 0 15px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: #d3c3c5;
+  font-size: 13px;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.nav a.active, .nav a:hover {
+  border-color: rgb(255 100 113 / 25%);
+  background: linear-gradient(135deg, rgb(196 41 58 / 26%), rgb(102 22 33 / 25%));
+  color: #ffafb4;
+  box-shadow: inset 0 0 16px rgb(231 60 76 / 8%), 0 0 17px rgb(231 60 76 / 12%);
+}
+.nav a:hover { transform: translateY(-1px); }
+.city {
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid #45252b;
+  border-radius: 999px;
+  background: #1a1113;
+  color: #eadbdd;
+}
+.city span { color: #ff727d; }
+.call-button {
+  position: relative;
+  min-height: 44px;
+  padding: 0 21px;
+  border: 1px solid rgb(255 160 167 / 25%);
+  border-radius: 999px;
+  background: linear-gradient(115deg, #f04859, #bb263a 70%, #9f1e32);
+  box-shadow: 0 7px 22px rgb(211 43 59 / 24%), inset 0 1px rgb(255 255 255 / 22%);
+  letter-spacing: .15px;
+}
+.call-button::after {
+  position: absolute;
+  inset: 2px;
+  border: 1px solid rgb(255 255 255 / 11%);
+  border-radius: inherit;
+  content: "";
+  pointer-events: none;
+}
+.menu-button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #633139;
+  border-radius: 50%;
+  background: #211316;
+}
+.hero-copy h1 {
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(58px, 6.2vw, 80px);
+  font-weight: 600;
+  letter-spacing: -2.6px;
+  line-height: .99;
+}
+.hero-copy h1 em {
+  color: #ff747e;
+  font-weight: 400;
+  letter-spacing: -2.2px;
+  text-shadow: 0 0 28px rgb(244 76 91 / 17%);
+}
+.hero-description {
+  max-width: 470px;
+  margin-top: 21px;
+  color: #d8c6c8;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 19px;
+  line-height: 1.65;
+  letter-spacing: .12px;
+}
+.eyebrow { letter-spacing: 1.55px; }
+.search-box {
+  border: 1px solid #5a3137;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #211517, #170f11);
+}
+.search-box button {
+  border: 1px solid rgb(255 185 190 / 24%);
+  background: linear-gradient(115deg, #fa5262, #c1283c 75%);
+  box-shadow: 0 5px 17px rgb(234 55 73 / 27%), inset 0 1px rgb(255 255 255 / 20%);
+  font-size: 14px;
+}
+.search-box button:hover { box-shadow: 0 0 14px rgb(255 73 91 / 65%), 0 0 30px rgb(214 43 59 / 34%); }
+@media (max-width: 720px) {
+  .header-inner { gap: 12px; }
+  .nav { gap: 0; }
+  .nav a { height: 42px; padding: 0 12px; }
+  .hero-copy h1 { font-size: 42px; letter-spacing: -1.5px; }
+  .hero-copy h1 em { letter-spacing: -1.2px; }
+  .hero-description { max-width: 340px; font-size: 17px; }
+}
+
+:root {
+  color-scheme: light;
+  --ink: #41212f;
+  --green: #8d214b;
+  --mint: #fff0e6;
+  --coral: #e85370;
+  --cream: #fff7f1;
+  --paper: #fffdfb;
+  --line: #f0d7d4;
+  --muted: #866c72;
+}
+body { background: #fff8f3; color: var(--ink); }
+.header {
+  border-bottom: 1px solid #f4d8d2;
+  background: rgb(255 252 249 / 94%);
+  box-shadow: 0 5px 25px rgb(143 47 76 / 8%);
+}
+.brand { color: #522438; }
+.brand b { color: #d44068; }
+.brand-mark { border: 0; background: linear-gradient(140deg, #ff9a4a, #e34870 72%); box-shadow: 0 5px 16px rgb(224 83 105 / 24%); }
+.nav a { color: #775665; }
+.nav a.active, .nav a:hover {
+  border-color: rgb(221 60 102 / 17%);
+  background: linear-gradient(120deg, #fff0dd, #ffe2e7);
+  color: #bd2856;
+  box-shadow: 0 4px 14px rgb(210 63 102 / 10%);
+}
+.city { border-color: #f1d8d1; background: #fff7f1; color: #654553; }
+.call-button, .primary-button, .booking-form button, .doctor-search button {
+  border: 0;
+  background: linear-gradient(115deg, #ff9a45, #ef5c62 48%, #ca2d65);
+  color: #fff;
+  box-shadow: 0 7px 19px rgb(221 72 92 / 23%), inset 0 1px rgb(255 255 255 / 28%);
+}
+.call-button::after { border-color: rgb(255 255 255 / 25%); }
+.search-hero {
+  border-bottom-color: #f2c5bd;
+  background:
+    radial-gradient(ellipse at 82% 28%, rgb(255 205 114 / 60%), transparent 34%),
+    radial-gradient(ellipse at 7% 100%, rgb(255 171 102 / 66%), transparent 43%),
+    linear-gradient(118deg, #ffb15e 0%, #f77965 48%, #d93d70 100%);
+}
+.search-hero::before {
+  background-image: linear-gradient(rgb(255 255 255 / 11%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 11%) 1px, transparent 1px);
+  mask-image: linear-gradient(90deg, transparent, #000 65%);
+}
+.search-hero::after { border-color: rgb(255 255 255 / 31%); box-shadow: 0 0 0 48px rgb(255 255 255 / 10%), 0 0 0 96px rgb(255 255 255 / 6%); }
+.breadcrumbs, .breadcrumbs a { color: #71364e; }
+.hero-copy h1 { color: #4a1930; text-shadow: 0 5px 26px rgb(255 255 255 / 18%); }
+.hero-copy h1 em { color: #fff9f1; text-shadow: 0 3px 14px rgb(126 30 68 / 20%); }
+.hero-description { color: #58283d; }
+.eyebrow { color: #7d2947; }
+.eyebrow::before { background: #fff3d4; box-shadow: 0 0 12px rgb(255 243 212 / 85%); }
+.hero-visual::before { background: transparent; }
+.pulse-ring { border-color: rgb(255 255 255 / 48%); }
+.pulse-ring-one { box-shadow: 0 0 55px rgb(255 255 255 / 25%), inset 0 0 45px rgb(255 255 255 / 18%); }
+.pulse-ring-two { border-color: rgb(255 255 255 / 30%); }
+.heart-symbol {
+  border-color: rgb(255 255 255 / 65%);
+  background: radial-gradient(circle at 50% 40%, rgb(255 255 255 / 38%), rgb(177 40 85 / 42%) 75%);
+  box-shadow: 0 0 60px rgb(255 255 255 / 27%), inset 0 0 26px rgb(255 255 255 / 22%);
+}
+.heart-outline { fill: rgb(255 255 255 / 18%); stroke: #fff6e9; filter: drop-shadow(0 0 8px rgb(255 255 255 / 68%)); }
+.pulse-line { stroke: #fff9ed; filter: drop-shadow(0 0 5px #fff); }
+.search-box {
+  border-color: #fff;
+  background: rgb(255 253 250 / 97%);
+  box-shadow: 0 18px 48px rgb(113 38 62 / 19%), 0 0 28px rgb(255 255 255 / 22%);
+}
+.search-box label { border-color: #f1dedb; }
+.search-box label span { color: #a18387; }
+.search-box input, .search-box select { color: #49283a; }
+.search-box input::placeholder { color: #aa9395; }
+.search-box button {
+  border-color: rgb(255 255 255 / 38%);
+  background: linear-gradient(115deg, #ffa044, #ed5c62 52%, #cb2d65);
+  box-shadow: 0 5px 17px rgb(234 79 90 / 25%), inset 0 1px rgb(255 255 255 / 30%);
+}
+.content, .doctors-section { background: #fffaf6; }
+.services-section { background: linear-gradient(135deg, #fff1e5, #fff1f4); }
+.about-section { background: linear-gradient(115deg, #c82d64, #ec5d67 58%, #f28a48); }
+.about-inner h2 { color: #fffaf2; }
+.about-inner > p { color: #fff1e8 !important; }
+.section-heading h2, .booking-inner h2 { color: #51263b; }
+.section-heading p, .section-kicker { color: #d34268; }
+.clinic-card, .filters, .results-head, .doctor-profile {
+  border-color: #f0deda;
+  background: #fff;
+  color: #452b39;
+  box-shadow: 0 8px 26px rgb(127 60 75 / 7%);
+}
+.clinic-card::before { background: linear-gradient(90deg, transparent, rgb(231 78 101 / 56%), transparent); }
+.clinic-card:hover, .doctor-profile:hover, .service-card:hover {
+  border-color: rgb(225 72 104 / 45%);
+  box-shadow: 0 14px 34px rgb(177 54 83 / 13%), 0 0 0 1px rgb(255 255 255 / 70%);
+}
+.clinic-top, .clinic-info, .card-actions, .info-item { border-color: #f3e5e1; }
+.clinic-info { background: #fff9f6; }
+.clinic-name h3, .rating strong, .info-item p, .info-item a, .doctor strong, .doctor-profile h3 { color: #492c3c; }
+.clinic-name p, .info-item small, .doctor small { color: #90777d; }
+.clinic-logo, .info-item > span { border-color: #f4dad5; background: #fff0e8; color: #d44967; }
+.logo-green { background: #fff0e8; color: #d44967; }
+.logo-blue { background: #fff0e8; color: #d44967; }
+.verified { border-color: #f7d8d3; background: #fff0eb; color: #bf4562; }
+.rating span { color: #ef9a3e; }
+.doctor-avatar { box-shadow: 0 0 14px rgb(197 61 95 / 10%); }
+.doctor-avatar.coral { background: #ffe3d7; color: #bd5a46; }
+.doctor-avatar.teal { background: #fde4df; color: #aa4e60; }
+.doctor-avatar.blue { background: #f5e1e9; color: #96506d; }
+.doctor-avatar.sand { background: #fff0d9; color: #a76e37; }
+.doctor-avatar.lilac { background: #f5e3ed; color: #95536f; }
+.results-count, .filters label, .filters legend, .filter-title h2, .results-head h2, .sort { color: #59404c; }
+.sort, .pagination a, .pagination span { border-color: #f0deda; background: #fff; color: #775d67; }
+.pagination a.current { border-color: #d63967; background: linear-gradient(125deg, #ef8950, #d33b69); color: #fff; }
+.pagination a.disabled { color: #bdadb0; }
+.filters input[type="checkbox"] { accent-color: #d83a69; }
+.filters select, .doctor-search input, .booking-form input, .booking-form select {
+  border-color: #ecd8d5;
+  background: #fff;
+  color: #4b3040;
+}
+.doctor-search input::placeholder, .booking-form input::placeholder { color: #a48d91; }
+.booking-section { background: linear-gradient(120deg, #fff0e2, #ffe9ec); }
+.booking-form button { background: linear-gradient(115deg, #ff9a45, #ef5c62 48%, #ca2d65); }
+.booking-status { color: #a8325b; }
+.about-promise span { color: #ffe6bf; }
+.about-promise strong { color: #fff8ed; }
+.doctor-specialty, .profile-link, .filter-title button { color: #d53b67; }
+.doctor-meta, .doctor-profile p, .service-card p { color: #826b72 !important; }
+.doctor-meta b { color: #c53260 !important; }
+.service-card { border-color: #f0d8d4; background: #fffaf7; color: #452b39; }
+.service-card h3 { color: #51263b; }
+.outline-button { border-color: #efd6d2; color: #775765; }
+.primary-button { color: #fff; }
+.nav.open { border-color: #f0d8d4; background: #fffaf7; box-shadow: 0 12px 24px rgb(106 47 68 / 14%); }
+.nav.open a { color: #775665; }
+.nav.open a.active { color: #bd2856; }
+.pagination-note { color: #8d7479; }
+.empty-results { border-color: #f0d7d4; background: #fff; color: #694451; }
+.booking-form input:focus, .booking-form select:focus, .doctor-search input:focus, .search-box input:focus, .search-box select:focus {
+  border-color: #dd4b70;
+  box-shadow: 0 0 0 3px rgb(225 74 105 / 13%);
+}
+.call-button:hover, .search-box button:hover, .doctor-search button:hover, .primary-button:hover, .booking-form button:hover {
+  box-shadow: 0 0 14px rgb(244 124 69 / 48%), 0 0 28px rgb(213 48 101 / 26%);
+}
+.city:hover, .filter-title button:hover, .profile-link:hover { color: #bd2856; text-shadow: 0 0 12px rgb(228 79 103 / 23%); }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline-color: #dc456f; }
+@media (max-width: 720px) {
+  .nav.open { background: #fffaf7; }
+  .nav.open a { color: #775665; }
+}
+
+.hero-visual {
+  top: 48px;
+  right: 68px;
+  width: 330px;
+  height: 270px;
+  display: block;
+  opacity: 1;
+}
+.hero-heart-visual { isolation: isolate; }
+.heart-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.orbit-outer {
+  width: 238px;
+  height: 238px;
+  box-shadow: 0 0 45px rgb(255 255 255 / 17%), inset 0 0 40px rgb(255 255 255 / 13%);
+}
+.orbit-inner {
+  width: 192px;
+  height: 192px;
+  border-color: rgb(255 255 255 / 34%);
+  border-style: dashed;
+}
+.heart-glass {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 176px;
+  height: 176px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgb(255 255 255 / 46%), rgb(255 231 220 / 15%));
+  box-shadow: 0 20px 55px rgb(139 31 79 / 23%), inset 0 0 28px rgb(255 255 255 / 27%);
+  backdrop-filter: blur(5px);
+  transform: translate(-50%, -54%);
+}
+.heart-glass svg { width: 138px; overflow: visible; filter: drop-shadow(0 10px 13px rgb(142 25 74 / 28%)); }
+.heart-shape { stroke: rgb(255 255 255 / 82%); stroke-width: 2.5; stroke-linejoin: round; }
+.heart-detail { filter: drop-shadow(0 1px 3px rgb(151 36 83 / 20%)); }
+.heart-star { position: absolute; color: #fff9db; text-shadow: 0 0 14px rgb(255 255 255 / 90%); }
+.star-one { top: 25px; right: 44px; font-size: 23px; }
+.star-two { bottom: 72px; left: 28px; font-size: 19px; }
+.heart-caption {
+  position: absolute;
+  right: 0;
+  bottom: 5px;
+  left: 0;
+  color: #fffaf5;
+  font-size: 11px;
+  line-height: 1.45;
+  text-align: center;
+  text-shadow: 0 2px 8px rgb(112 31 67 / 28%);
+}
+.heart-caption b { font-size: 13px; font-weight: 700; }
+@media (max-width: 950px) {
+  .hero-visual { right: 28px; width: 290px; height: 265px; opacity: 1; }
+}
+@media (max-width: 720px) {
+  .hero-visual { top: 110px; right: -42px; width: 185px; height: 230px; opacity: .35; }
+  .orbit-outer { width: 170px; height: 170px; }
+  .orbit-inner { width: 138px; height: 138px; }
+  .heart-glass { width: 112px; height: 112px; }
+  .heart-glass svg { width: 98px; }
+  .star-one { top: 26px; right: 12px; font-size: 17px; }
+  .star-two { bottom: 66px; left: 2px; font-size: 15px; }
+  .heart-caption { display: none; }
+}
+
+body { background: #f2c2d2; }
+.header { background: rgb(255 240 244 / 96%); }
+.search-hero {
+  background:
+    radial-gradient(ellipse at 82% 28%, rgb(255 220 230 / 62%), transparent 34%),
+    radial-gradient(ellipse at 10% 100%, rgb(244 155 182 / 48%), transparent 43%),
+    linear-gradient(118deg, #f8b7cc 0%, #ec86a7 48%, #d64d88 100%);
+}
+.content, .doctors-section { background: #f5d4df; }
+.services-section { background: linear-gradient(135deg, #f8dce6, #f7d5e0); }
+.about-section { background: linear-gradient(115deg, #c82b68, #d83a71 57%, #e96d62); }
+.booking-section { background: linear-gradient(120deg, #efc7d5, #f5d1dc 60%, #f8d6e2); }
+.search-box {
+  right: auto;
+  left: 28px;
+  width: 470px;
+  height: 66px;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, .82fr) 92px;
+  border-radius: 9px;
+}
+.search-box label { padding: 0 14px; }
+.search-box input, .search-box select { height: 24px; font-size: 13px; }
+.search-box button { margin: 8px; border-radius: 6px; font-size: 12px; }
+@media (max-width: 720px) {
+  .search-box {
+    right: 16px;
+    bottom: -54px;
+    left: 16px;
+    width: auto;
+    height: 108px;
+    grid-template-columns: minmax(0, 1fr) 90px;
+  }
+  .search-box label { height: 54px; }
+  .search-box label:nth-child(2) { border-right: 0; }
+  .search-box button { grid-column: 1 / -1; height: 34px; margin: 0 8px 8px; }
+}
+
+.search-hero {
+  background:
+    radial-gradient(ellipse at 73% 26%, rgb(173 101 255 / 27%), transparent 29%),
+    radial-gradient(ellipse at 30% 76%, rgb(222 60 139 / 24%), transparent 38%),
+    radial-gradient(ellipse at 95% 82%, rgb(87 111 255 / 20%), transparent 34%),
+    linear-gradient(125deg, #100e2b 0%, #211239 52%, #321440 100%);
+}
+.search-hero::before {
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 24%, rgb(255 255 255 / 92%) 55%, transparent 100%),
+    radial-gradient(1px 1px at 28% 66%, rgb(255 239 217 / 88%) 55%, transparent 100%),
+    radial-gradient(2px 2px at 46% 18%, rgb(255 255 255 / 86%) 55%, transparent 100%),
+    radial-gradient(1px 1px at 61% 73%, rgb(255 232 248 / 92%) 55%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 84% 57%, rgb(255 255 255 / 90%) 55%, transparent 100%),
+    radial-gradient(1px 1px at 93% 18%, rgb(255 238 218 / 88%) 55%, transparent 100%);
+  background-size: 290px 220px, 360px 270px, 410px 250px, 330px 290px, 380px 240px, 300px 260px;
+  mask-image: none;
+  opacity: .7;
+}
+.search-hero::after {
+  border-color: rgb(204 173 255 / 24%);
+  box-shadow: 0 0 0 48px rgb(195 132 255 / 7%), 0 0 0 96px rgb(160 104 255 / 4%);
+}
+.breadcrumbs, .breadcrumbs a { color: #d3c8e8; }
+.hero-copy h1 { color: #fff7ff; text-shadow: 0 4px 24px rgb(191 118 255 / 20%); }
+.hero-copy h1 em { color: #ffb8db; }
+.hero-description { color: #e4d8f1; }
+.eyebrow { color: #ffd2e6; }
+.eyebrow::before { background: #ffe4a8; box-shadow: 0 0 12px rgb(255 228 168 / 90%); }
+
+button,
+.call-button,
+.city,
+.nav a,
+.sort,
+.filter-title button,
+.outline-button,
+.primary-button,
+.profile-link,
+.pagination a,
+.doctor,
+.service-card {
+  position: relative;
+  isolation: isolate;
+  border-color: rgb(255 218 166 / 78%);
+  box-shadow: 0 5px 13px rgb(54 17 51 / 22%), inset 0 1px rgb(255 255 255 / 28%);
+  filter: drop-shadow(0 0 5px rgb(255 194 155 / 24%));
+  transition: filter .25s ease, box-shadow .25s ease, border-color .25s ease, transform .2s ease;
+  animation: gentle-control-glow 4.6s ease-in-out infinite;
+}
+button,
+.call-button,
+.city,
+.nav a,
+.sort,
+.filter-title button,
+.outline-button,
+.primary-button,
+.profile-link,
+.pagination a,
+.doctor,
+.service-card {
+  overflow: hidden;
+}
+button::before,
+.call-button::before,
+.city::before,
+.nav a::before,
+.sort::before,
+.filter-title button::before,
+.outline-button::before,
+.primary-button::before,
+.profile-link::before,
+.pagination a::before,
+.doctor::before,
+.service-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 2px;
+  border-radius: inherit;
+  background: repeating-linear-gradient(135deg, rgb(255 255 255 / 14%) 0 1px, transparent 1px 10px);
+  content: "";
+  opacity: .38;
+  pointer-events: none;
+  animation: gentle-pattern-glint 5s ease-in-out infinite alternate;
+}
+button:hover,
+.call-button:hover,
+.city:hover,
+.nav a:hover,
+.sort:hover,
+.filter-title button:hover,
+.outline-button:hover,
+.primary-button:hover,
+.profile-link:hover,
+.pagination a:hover,
+.doctor:hover,
+.service-card:hover {
+  border-color: #ffe1a8;
+  box-shadow: 0 8px 18px rgb(54 17 51 / 30%), inset 0 1px rgb(255 255 255 / 34%);
+  filter: drop-shadow(0 0 9px rgb(255 224 171 / 62%)) drop-shadow(0 0 14px rgb(221 73 157 / 44%));
+}
+.clinic-card,
+.doctor-profile,
+.filters,
+.results-head {
+  position: relative;
+  isolation: isolate;
+  border-color: rgb(221 107 153 / 42%);
+  box-shadow: 0 10px 24px rgb(54 17 51 / 16%), 0 2px 6px rgb(54 17 51 / 9%);
+  filter: drop-shadow(0 0 9px rgb(218 69 132 / 12%));
+}
+.clinic-card::after,
+.doctor-profile::before,
+.filters::before,
+.results-head::before {
+  position: absolute;
+  z-index: -1;
+  inset: 1px;
+  border-radius: inherit;
+  background: repeating-linear-gradient(135deg, rgb(218 83 137 / 7%) 0 1px, transparent 1px 13px);
+  content: "";
+  pointer-events: none;
+  animation: gentle-pattern-glint 6s ease-in-out infinite alternate;
+}
+.service-card::before { opacity: .22; }
+.doctor {
+  overflow: hidden;
+  padding: 4px 6px;
+  border: 1px solid rgb(221 107 153 / 26%);
+  border-radius: 8px;
+}
+.search-box button,
+.doctor-search button,
+.booking-form button,
+.filter-title button {
+  border: 1px solid rgb(255 218 166 / 82%);
+}
+.filter-title button {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgb(255 247 251 / 88%);
+}
+.search-box button,
+.doctor-search button,
+.booking-form button,
+.filter-title button,
+.menu-button {
+  border: 1px solid rgb(255 218 166 / 82%);
+  box-shadow: 0 5px 13px rgb(54 17 51 / 22%), inset 0 1px rgb(255 255 255 / 28%);
+}
+.search-box button:hover,
+.doctor-search button:hover,
+.booking-form button:hover,
+.filter-title button:hover,
+.menu-button:hover {
+  box-shadow: 0 8px 18px rgb(54 17 51 / 30%), inset 0 1px rgb(255 255 255 / 34%);
+}
+.clinic-card:hover,
+.doctor-profile:hover,
+.filters:hover,
+.results-head:hover {
+  box-shadow: 0 14px 30px rgb(54 17 51 / 22%), 0 4px 10px rgb(54 17 51 / 12%);
+  filter: drop-shadow(0 0 13px rgb(218 69 132 / 28%));
+}
+@keyframes gentle-control-glow {
+  0%, 100% { filter: drop-shadow(0 0 3px rgb(255 194 155 / 20%)); }
+  50% { filter: drop-shadow(0 0 8px rgb(255 218 166 / 46%)) drop-shadow(0 0 12px rgb(221 73 157 / 24%)); }
+}
+@keyframes gentle-pattern-glint {
+  from { opacity: .18; }
+  to { opacity: .4; }
+}
+
+body { background: #080b1d; color: #e8edff; }
+.header {
+  border-bottom-color: rgb(70 222 255 / 22%);
+  background: rgb(9 13 33 / 95%);
+  box-shadow: 0 6px 26px rgb(3 5 20 / 42%);
+}
+.brand { color: #f0edff; }
+.brand b { color: #38e8f4; }
+.brand-mark { background: linear-gradient(140deg, #24e4f2, #785cff 72%); box-shadow: 0 0 20px rgb(45 223 255 / 34%); }
+.nav a { color: #c1c9e6; }
+.nav a.active, .nav a:hover {
+  border-color: rgb(82 230 255 / 32%);
+  background: linear-gradient(120deg, rgb(43 216 242 / 13%), rgb(132 77 255 / 23%));
+  color: #fff;
+  box-shadow: inset 0 0 16px rgb(48 222 255 / 10%), 0 0 18px rgb(89 114 255 / 24%);
+}
+.nav.open { border-color: rgb(82 230 255 / 24%); background: #111632; }
+.nav.open a, .nav.open a.active { color: #eaf3ff; }
+.city { border-color: rgb(84 221 255 / 38%); background: #111732; color: #e7f2ff; }
+.city span { color: #42ebff; }
+.call-button,
+.primary-button,
+.booking-form button,
+.doctor-search button,
+.search-box button {
+  border-color: rgb(131 246 255 / 82%);
+  background: linear-gradient(115deg, #25dce9, #655cff 56%, #a34cff);
+  color: #fff;
+  box-shadow: 0 6px 20px rgb(30 198 255 / 24%), inset 0 1px rgb(255 255 255 / 34%);
+}
+.call-button::after { border-color: rgb(200 252 255 / 30%); }
+.search-hero {
+  background:
+    radial-gradient(ellipse at 74% 27%, rgb(111 76 255 / 33%), transparent 29%),
+    radial-gradient(ellipse at 28% 78%, rgb(26 208 242 / 18%), transparent 37%),
+    radial-gradient(ellipse at 94% 80%, rgb(197 62 255 / 22%), transparent 34%),
+    linear-gradient(125deg, #090d24 0%, #111535 48%, #20123b 100%);
+}
+.search-hero::after {
+  border-color: rgb(99 227 255 / 25%);
+  box-shadow: 0 0 0 48px rgb(94 104 255 / 9%), 0 0 0 96px rgb(36 212 255 / 5%);
+}
+.hero-copy h1 em { color: #67f0ff; text-shadow: 0 0 20px rgb(52 231 255 / 30%); }
+.eyebrow { color: #b6a8ff; }
+.eyebrow::before { background: #50edff; box-shadow: 0 0 13px rgb(50 233 255 / 90%); }
+.content, .doctors-section { background: linear-gradient(145deg, #0b1027, #10152f 60%, #11132c); }
+.services-section { background: linear-gradient(135deg, #10122e, #171331 55%, #111a35); }
+.about-section { background: linear-gradient(120deg, #11112d, #20113d 58%, #151638); }
+.booking-section { background: linear-gradient(120deg, #0c122b, #151632 58%, #1c1234); }
+.about-inner h2, .about-inner > p, .booking-inner h2 { color: #f1f2ff !important; }
+.booking-inner > div > p, .section-heading p, .section-kicker { color: #56e9fa; }
+.section-heading h2 { color: #f1f2ff; }
+.clinic-card, .doctor-profile, .filters, .results-head {
+  border-color: #b8caff;
+  background: #f7f8ff;
+  color: #1b2041;
+  box-shadow: 0 12px 30px rgb(2 5 23 / 36%), 0 0 15px rgb(62 194 255 / 12%);
+}
+.clinic-card::after, .doctor-profile::before, .filters::before, .results-head::before {
+  background: repeating-linear-gradient(135deg, rgb(70 155 255 / 8%) 0 1px, transparent 1px 13px);
+}
+.clinic-card::before { background: linear-gradient(90deg, transparent, rgb(49 224 255 / 68%), transparent); }
+.clinic-top, .clinic-info, .card-actions, .info-item { border-color: #e1e6f4; }
+.clinic-info { background: #f1f4ff; }
+.clinic-name h3, .rating strong, .info-item p, .info-item a, .doctor strong, .doctor-profile h3 { color: #202344; }
+.clinic-name p, .info-item small, .doctor small { color: #727b9b; }
+.clinic-logo, .info-item > span { border-color: #d7ddfb; background: #e9edff; color: #5d60cb; }
+.logo-green, .logo-blue { background: #e7faff; color: #167caa; }
+.verified { border-color: #c8eff9; background: #e4faff; color: #087c9e; }
+.rating span { color: #7562e8; }
+.doctor-avatar { box-shadow: 0 0 15px rgb(82 137 255 / 18%); }
+.doctor-avatar.coral, .doctor-avatar.teal { background: #ddf8ff; color: #137f9c; }
+.doctor-avatar.blue, .doctor-avatar.lilac { background: #e9e5ff; color: #6253bf; }
+.doctor-avatar.sand { background: #f6e8ff; color: #8d4fae; }
+.doctor-specialty, .doctor-meta b { color: #6b59d8 !important; }
+.doctor-meta, .doctor-profile p, .service-card p { color: #697391 !important; }
+.results-count, .filters label, .filters legend, .filter-title h2, .results-head h2, .sort { color: #303656; }
+.sort, .pagination a, .pagination span { border-color: #d7def4; background: #f8f9ff; color: #495271; }
+.pagination a.current { border-color: #665cf0; background: linear-gradient(125deg, #27dce9, #675cf5 58%, #a34cff); color: #fff; }
+.filters input[type="checkbox"] { accent-color: #15cde5; }
+.filters select, .doctor-search input, .booking-form input, .booking-form select {
+  border-color: #cbd4f2;
+  background: #fbfcff;
+  color: #202344;
+}
+.doctor-search input::placeholder, .booking-form input::placeholder { color: #828ba7; }
+.booking-status { color: #4a5d9c; }
+.doctor-specialty, .profile-link, .filter-title button { color: #5b55d7; }
+.service-card { border-color: #c9d4fa; background: #f5f7ff; color: #1b2041; }
+.service-card h3 { color: #282b56; }
+.outline-button { border-color: #c7d4f4; color: #464d76; }
+.clinic-card:hover, .doctor-profile:hover, .service-card:hover {
+  border-color: #52e9ff;
+  box-shadow: 0 16px 34px rgb(2 5 23 / 42%), 0 0 20px rgb(52 221 255 / 26%);
+}
+button, .call-button, .city, .nav a, .sort, .filter-title button,
+.outline-button, .primary-button, .profile-link, .pagination a, .doctor, .service-card {
+  border-color: rgb(93 232 255 / 78%);
+  box-shadow: 0 6px 16px rgb(3 8 34 / 35%), 0 0 12px rgb(31 203 255 / 18%), inset 0 1px rgb(255 255 255 / 30%);
+  filter: drop-shadow(0 0 6px rgb(37 210 255 / 25%));
+}
+button:hover, .call-button:hover, .city:hover, .nav a:hover, .sort:hover,
+.filter-title button:hover, .outline-button:hover, .primary-button:hover,
+.profile-link:hover, .pagination a:hover, .doctor:hover, .service-card:hover {
+  border-color: #a4fbff;
+  box-shadow: 0 8px 20px rgb(3 8 34 / 42%), 0 0 18px rgb(38 225 255 / 38%), inset 0 1px rgb(255 255 255 / 36%);
+  filter: drop-shadow(0 0 10px rgb(59 224 255 / 55%)) drop-shadow(0 0 14px rgb(129 83 255 / 35%));
+}
+.search-box button, .doctor-search button, .booking-form button,
+.filter-title button, .menu-button {
+  border-color: #8df7ff;
+  background: linear-gradient(115deg, #23dce9, #675cff 58%, #a34cff);
+  color: #fff;
+  box-shadow: 0 6px 18px rgb(27 188 255 / 32%), inset 0 1px rgb(255 255 255 / 34%);
+}
+.search-box button:hover, .doctor-search button:hover, .booking-form button:hover,
+.filter-title button:hover, .menu-button:hover {
+  box-shadow: 0 8px 22px rgb(31 200 255 / 40%), 0 0 20px rgb(108 89 255 / 34%);
+}
+.filter-title button { background: #edf2ff; color: #5057bd; }
+.doctor { border-color: rgb(103 173 255 / 40%); }
+.clinic-card, .doctor-profile, .filters, .results-head {
+  border-color: rgb(106 190 255 / 45%);
+  filter: drop-shadow(0 0 10px rgb(47 183 255 / 18%));
+}
+.clinic-card:hover, .doctor-profile:hover, .filters:hover, .results-head:hover {
+  filter: drop-shadow(0 0 14px rgb(56 220 255 / 30%));
+}
+@keyframes gentle-control-glow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgb(47 213 255 / 24%)); }
+  50% { filter: drop-shadow(0 0 9px rgb(69 231 255 / 48%)) drop-shadow(0 0 13px rgb(123 82 255 / 30%)); }
+}
+@keyframes gentle-pattern-glint {
+  from { opacity: .16; }
+  to { opacity: .36; }
+}
+.heart-glass svg.anatomical-heart {
+  width: 164px;
+  overflow: visible;
+  filter: drop-shadow(0 8px 11px rgb(22 28 93 / 38%));
+}
+.anatomical-heart .heart-vessel { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.anatomical-heart .heart-shape { filter: drop-shadow(0 3px 6px rgb(87 27 119 / 35%)); }
+@media (max-width: 720px) {
+  .heart-glass svg.anatomical-heart { width: 98px; }
+}
+@keyframes anatomical-heartbeat {
+  0%, 100% { transform: scale(1); }
+  10% { transform: scale(1.055); }
+  20% { transform: scale(1); }
+  31% { transform: scale(1.035); }
+  43% { transform: scale(1); }
+}
+.heart-glass svg.anatomical-heart {
+  transform-origin: center;
+  animation: anatomical-heartbeat 1.15s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .heart-glass svg.anatomical-heart { animation: none; }
+}
+.doctor-image-note { margin: -12px 0 16px; color: #d3d9f1; font-size: 11px; line-height: 1.6; }
