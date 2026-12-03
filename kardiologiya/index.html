@@ -6,13 +6,14 @@
   <meta name="theme-color" content="#100b0d">
   <title>Найдите кардиолога в Ташкенте — Nur Cardio</title>
   <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/svg+xml" href="./img/nur-cardio-mark.svg">
 </head>
 <body>
   <header class="header" id="top">
     <div class="header-inner">
       <a class="brand" href="#top" aria-label="Nur Cardio">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32"><path d="M16 27S4 20.1 4 11.8C4 7.5 7.3 5 10.7 5c2.1 0 4.1 1.1 5.3 3 1.2-1.9 3.2-3 5.3-3C24.7 5 28 7.5 28 11.8 28 20.1 16 27 16 27Z"/></svg>
+          <img src="./img/nur-cardio-mark.svg" alt="">
         </span>
         <span><b>nur</b>cardio</span>
       </a>
@@ -24,7 +25,7 @@
       </nav>
       <div class="header-actions">
         <button class="city" type="button"><span>⌖</span> Ташкент</button>
-        <a class="call-button" href="tel:+998712033003">Позвонить</a>
+        <a class="call-button" href="tel:+998870021540" aria-label="Позвонить: +998 87 002 15 40">+998 87 002 15 40</a>
       </div>
       <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
     </div>
@@ -235,16 +236,17 @@
           <h2>Qabulga yoziling</h2>
         </div>
         <form class="booking-form" id="booking-form">
-          <input type="text" name="name" placeholder="Ismingiz" required>
-          <input type="tel" name="phone" placeholder="+998 __ ___ __ __" required>
+          <input type="text" name="first_name" placeholder="Ismingiz" autocomplete="given-name" required>
+          <input type="text" name="last_name" placeholder="Familiyangiz" autocomplete="family-name" required>
+          <input type="tel" name="phone" placeholder="+998 __ ___ __ __" autocomplete="tel" required>
           <select name="specialist">
             <option>Кардиолог</option>
             <option>Интервенционный кардиолог</option>
             <option>Электрофизиолог</option>
           </select>
-          <button type="submit">Yozilish <span>→</span></button>
+          <button type="submit">Emailni yuborish <span>→</span></button>
         </form>
-        <p class="booking-status" role="status" aria-live="polite"></p>
+        <p class="booking-status" role="status" aria-live="polite">Avtomatik yuborish uchun EmailJS sozlamalari kerak. Ariza ma’lumotlari EmailJS orqali yuboriladi.</p>
       </div>
     </section>
 
@@ -397,7 +399,21 @@
     </section>
   </main>
 
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
   <script>
+    const emailjsConfig = {
+      publicKey: "",
+      serviceId: "",
+      templateId: ""
+    };
+
+    if (window.emailjs && emailjsConfig.publicKey) {
+      window.emailjs.init({
+        publicKey: emailjsConfig.publicKey,
+        limitRate: { id: "nur-cardio-booking", throttle: 10000 }
+      });
+    }
+
     const menuButton = document.querySelector(".menu-button");
     const nav = document.querySelector(".nav");
     const searchForm = document.querySelector(".search-box");
@@ -476,15 +492,84 @@
       document.querySelector(".search-box").scrollIntoView({ behavior: "smooth", block: "center" });
     });
 
-    bookingForm.addEventListener("submit", (event) => {
+    function buildBookingMailto(formData) {
+      const message = [
+        "Nur Cardio — qabulga yozilish so‘rovi",
+        `Ism: ${String(formData.get("first_name") || "").trim()}`,
+        `Familiya: ${String(formData.get("last_name") || "").trim()}`,
+        `Telefon: ${String(formData.get("phone") || "").trim()}`,
+        `Mutaxassis: ${formData.get("specialist") || ""}`
+      ].join("\n");
+      return `mailto:vasiya624@gmail.com?subject=${encodeURIComponent("Nur Cardio — qabulga yozilish")}&body=${encodeURIComponent(message)}`;
+    }
+
+    function showManualEmailFallback(status, mailto, message) {
+      const fallbackLink = document.createElement("a");
+      fallbackLink.href = mailto;
+      fallbackLink.textContent = "pochta dasturida yuborish";
+      status.replaceChildren(document.createTextNode(`${message} `), fallbackLink, document.createTextNode("."));
+    }
+
+    bookingForm.addEventListener("submit", async (event) => {
       event.preventDefault();
       const status = document.querySelector(".booking-status");
-      status.textContent = "Это демонстрационная форма и она не отправляет заявку. Для записи позвоните: +998 71 203 30 03.";
+      const bookingData = new FormData(bookingForm);
+      const mailto = buildBookingMailto(bookingData);
+      const submitButton = bookingForm.querySelector('button[type="submit"]');
+      const firstName = String(bookingData.get("first_name") || "").trim();
+      const lastName = String(bookingData.get("last_name") || "").trim();
+      const phone = String(bookingData.get("phone") || "").trim();
+      const specialist = String(bookingData.get("specialist") || "");
+      const templateParams = {
+        first_name: firstName,
+        last_name: lastName,
+        name: `${firstName} ${lastName}`.trim(),
+        time: new Intl.DateTimeFormat("uz-UZ", { dateStyle: "medium", timeStyle: "short" }).format(new Date()),
+        phone,
+        specialist,
+        message: `Telefon: ${phone}; Mutaxassis: ${specialist}`
+      };
+
+      if (!window.emailjs || !emailjsConfig.publicKey || !emailjsConfig.serviceId || !emailjsConfig.templateId) {
+        showManualEmailFallback(status, mailto, "EmailJS hali sozlanmagan. Hozircha arizani qo‘lda yuboring:");
+        return;
+      }
+
+      submitButton.disabled = true;
+      status.textContent = "Arizangiz yuborilmoqda...";
+      try {
+        await window.emailjs.send(emailjsConfig.serviceId, emailjsConfig.templateId, templateParams);
+        status.textContent = "Arizangiz yuborildi. Tez orada siz bilan bog‘lanamiz.";
+        bookingForm.reset();
+      } catch (error) {
+        console.error("EmailJS booking submission failed:", error);
+        showManualEmailFallback(status, mailto, "Avtomatik yuborish amalga oshmadi. Qayta urinib ko‘ring yoki");
+      } finally {
+        submitButton.disabled = false;
+      }
     });
 
     const doctorSearchInput = document.querySelector("#doctor-search-input");
     const doctorSearchButton = document.querySelector("#doctor-search-button");
     const doctorProfiles = document.querySelectorAll(".doctor-profile");
+    const revealTargets = document.querySelectorAll(".doctor-profile, .clinic-card, .service-card");
+
+    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealTargets.forEach((element, index) => {
+        element.classList.add("scroll-reveal");
+        element.style.setProperty("--reveal-delay", `${(index % 3) * 90}ms`);
+        revealObserver.observe(element);
+      });
+    }
 
     function filterDoctors() {
       const query = doctorSearchInput.value.trim().toLowerCase();

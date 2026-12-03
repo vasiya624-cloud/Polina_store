@@ -58,6 +58,7 @@ button, input, select { font: inherit; }
   background: var(--green);
 }
 .brand-mark svg { width: 21px; fill: none; stroke: #fff; stroke-width: 1.8; }
+.brand-mark img { width: 25px; height: 25px; display: block; filter: brightness(0) invert(1); }
 .nav { display: flex; align-items: center; gap: 30px; height: 100%; }
 .nav a {
   height: 100%;
@@ -386,7 +387,7 @@ button, input, select { font: inherit; }
 .booking-section { scroll-margin-top: 20px; padding: 62px 0; background: #f1eae2; }
 .booking-inner { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 30px; }
 .booking-inner > div > p { margin: 0 0 5px; color: var(--coral); font-size: 11px; font-weight: 800; text-transform: uppercase; }
-.booking-form { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 8px; }
+.booking-form { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 8px; }
 .booking-form input, .booking-form select {
   height: 48px;
   min-width: 0;
@@ -407,6 +408,7 @@ button, input, select { font: inherit; }
   cursor: pointer;
   font-weight: 800;
 }
+.booking-form button:disabled { opacity: .65; cursor: wait; }
 .booking-status { grid-column: 2; min-height: 20px; margin: 0; color: #587b70; font-size: 12px; }
 
 @media (max-width: 950px) {
@@ -416,6 +418,9 @@ button, input, select { font: inherit; }
   .content-inner { grid-template-columns: 190px 1fr; }
   .specialists { grid-template-columns: 70px repeat(2, 1fr); }
   .doctor:nth-of-type(4) { display: none; }
+  .booking-inner { grid-template-columns: 1fr; gap: 18px; }
+  .booking-status { grid-column: 1; }
+  .booking-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
   .header { height: 66px; }
@@ -1427,3 +1432,69 @@ button:hover, .call-button:hover, .city:hover, .nav a:hover, .sort:hover,
   .heart-glass svg.anatomical-heart { animation: none; }
 }
 .doctor-image-note { margin: -12px 0 16px; color: #d3d9f1; font-size: 11px; line-height: 1.6; }
+.hero-copy .eyebrow, .hero-copy h1, .hero-copy .hero-description {
+  animation: cardio-rise-in .7s ease-out both;
+}
+.hero-copy h1 { animation-delay: .1s; }
+.hero-copy .hero-description { animation-delay: .2s; }
+.search-box { animation: cardio-rise-in .75s .25s ease-out both; }
+.hero-visual { animation: cardio-float 5s ease-in-out infinite; }
+.orbit-outer { animation: cardio-orbit-breathe 4.5s ease-in-out infinite; }
+.orbit-inner { animation: cardio-orbit-spin 38s linear infinite; }
+.heart-star.star-one { animation: cardio-twinkle 2.4s ease-in-out infinite; }
+.heart-star.star-two { animation: cardio-twinkle 3s .8s ease-in-out infinite reverse; }
+.doctor-profile, .clinic-card, .service-card {
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.doctor-profile:hover, .clinic-card:hover { transform: translateY(-5px); }
+.doctor-profile > img { transition: transform .55s cubic-bezier(.2, .75, .3, 1); }
+.doctor-profile:hover > img { transform: scale(1.055); }
+.service-card:hover { transform: translateY(-5px); }
+.scroll-reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease var(--reveal-delay, 0ms), transform .65s ease var(--reveal-delay, 0ms); }
+.scroll-reveal.is-visible { opacity: 1; transform: translateY(0); }
+.doctor-profile.scroll-reveal.is-visible:hover,
+.clinic-card.scroll-reveal.is-visible:hover { transform: translateY(-5px); }
+.service-card.scroll-reveal.is-visible:hover { transform: translateY(-5px); }
+
+@keyframes cardio-rise-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes cardio-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes cardio-orbit-breathe {
+  0%, 100% { transform: translate(-50%, -50%) scale(.96); opacity: .68; }
+  50% { transform: translate(-50%, -50%) scale(1.04); opacity: 1; }
+}
+@keyframes cardio-orbit-spin {
+  from { transform: translate(-50%, -50%) rotate(0); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+@keyframes cardio-twinkle {
+  0%, 100% { opacity: .48; transform: scale(.82) rotate(-8deg); }
+  50% { opacity: 1; transform: scale(1.14) rotate(8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy .eyebrow, .hero-copy h1, .hero-copy .hero-description, .search-box,
+  .hero-visual, .orbit-outer, .orbit-inner, .heart-star, .heart-glass svg.anatomical-heart {
+    animation: none !important;
+  }
+  .scroll-reveal { opacity: 1; transform: none; }
+}
+
+:root { --header-height: 78px; }
+.search-hero {
+  position: relative;
+  height: clamp(500px, 72vh, 610px);
+  min-height: 500px;
+}
+.hero-inner { min-height: inherit; }
+.search-box { bottom: 24px; }
+.section, .booking-section, .content { scroll-margin-top: calc(var(--header-height) + 12px); }
+@media (max-width: 720px) {
+  :root { --header-height: 66px; }
+  .search-hero { height: clamp(500px, 76vh, 620px); }
+  .search-box { bottom: 20px; }
+}
