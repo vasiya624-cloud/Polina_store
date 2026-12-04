@@ -9,6 +9,8 @@ on:
       - "kardiologiya/index.html"
       - "kardiologiya/css/style.css"
       - "kardiologiya/img/nur-cardio-mark.svg"
+      - "index.html"
+      - "css/style.css"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -33,11 +35,13 @@ jobs:
 
       - name: Assemble published sites
         run: |
-          mkdir -p public/portfolio public/kardiologiya/css public/kardiologiya/img
+          mkdir -p public/portfolio public/kardiologiya/css public/kardiologiya/img public/klinika/css
           cp portfolio/index.html portfolio/style.css public/portfolio/
           cp kardiologiya/index.html public/kardiologiya/
           cp kardiologiya/css/style.css public/kardiologiya/css/
           cp kardiologiya/img/nur-cardio-mark.svg public/kardiologiya/img/
+          cp index.html public/klinika/
+          cp css/style.css public/klinika/css/
           cat > public/index.html <<'EOF'
           <!doctype html>
           <html lang="uz">

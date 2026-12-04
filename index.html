@@ -1,272 +1,219 @@
 <!doctype html>
-<html lang="uz">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#13091c">
-  <meta name="description" content="_pa1na kiyim do‘koni — jozibali glam obrazlar, yangi uslub va yorqin moda.">
-  <title>_pa1na | Kiyim do‘koni</title>
+  <meta name="theme-color" content="#ffffff">
+  <title>Кардиология в Ташкенте — Clinics.uz</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav wrap" aria-label="Asosiy menyu">
-      <a class="brand" href="#bosh-sahifa" aria-label="Bosh sahifa">
-        <span class="brand-mark" aria-hidden="true">p</span>
-        <span>_Pa1na</span>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="Clinics.uz">
+        <span class="logo-heart" aria-hidden="true">♥</span>
+        <span class="logo-name">clinics.<b>uz</b></span>
       </a>
-      <button class="menu-button" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav-links">
-        <span aria-hidden="true">☰</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#men-haqimda">Do‘kon haqida</a>
-        <a href="#xizmatlar">Uslub</a>
-        <a href="#ishlarim">Kolleksiya</a>
-        <a class="nav-contact" href="#boglanish">Aloqa ↗</a>
-      </div>
-    </nav>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#">Врачи</a>
+        <a class="active" href="#">Клиники</a>
+        <a href="#">Услуги</a>
+        <a href="#">Статьи</a>
+      </nav>
+      <button class="city-button" type="button">Ташкент <span>⌄</span></button>
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
   </header>
 
   <main>
-    <section class="hero" id="bosh-sahifa">
-      <div class="hero-inner wrap">
-        <div class="hero-copy">
-          <p class="eyebrow">GLAM COLLECTION · _pa1na</p>
-          <h1>Oddiy emas.<br><span>Zamonaviy bo‘l.</span></h1>
-          <p>Ko‘rinishing gapirsin. Pushti, jilo va o‘ziga ishonchga to‘la obrazlar bilan uslubingni namoyon qil.</p>
-          <div class="hero-actions">
-            <a class="button" href="#ishlarim">Kolleksiyani ko‘rish <span aria-hidden="true">↘</span></a>
-            <a class="button secondary" href="#men-haqimda">Do‘kon haqida</a>
-          </div>
-          <div class="hero-note"><span class="availability" aria-hidden="true"></span> Bugun o‘zingiz uchun yarashing</div>
-        </div>
-        <div class="hero-art" aria-label="_pa1na kiyim do‘koni uchun bezakli tasvir">
-          <div class="orb" aria-hidden="true"></div>
-          <div class="art-card">
-            <img class="hero-garment" src="img/pa1na-hero-new.jpg" alt="Kechki qizil payetli liboslardagi ikki model">
-          </div>
-          <div class="art-caption">GLAM EDIT · _pa1na</div>
-        </div>
-      </div>
-    </section>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Навигация">
+        <a href="#">Медицинские центры и клиники</a>
+        <span>›</span>
+        <span>Кардиология</span>
+      </nav>
 
-    <div class="glam-marquee" aria-label="_pa1na glam kolleksiyasi">
-      <div class="glam-track" aria-hidden="true">
-        <span>GLAM IS AN ATTITUDE</span><b>✦</b><span>_pa1na</span><b>✦</b><span>OWN YOUR LOOK</span><b>✦</b><span>GLAM IS AN ATTITUDE</span><b>✦</b><span>_pa1na</span><b>✦</b><span>OWN YOUR LOOK</span><b>✦</b>
-      </div>
+      <section class="page-title">
+        <h1>Кардиология в Ташкенте</h1>
+        <p>357 врачей · 1011 проверенных отзывов · Средняя оценка 4.9 · Средний стаж 19 лет</p>
+        <p>Стоимость консультации кардиолога: от 20 000 до 450 000 сум (средняя цена 196 000 сум)</p>
+      </section>
+
+      <aside class="promo-banner">
+        <div>
+          <span class="promo-kicker">Проверенное здоровье</span>
+          <strong>Запишитесь к кардиологу удобно и быстро</strong>
+        </div>
+        <button type="button">Подобрать врача</button>
+      </aside>
+
+      <section class="categories" aria-labelledby="categories-title">
+        <h2 id="categories-title">Категории</h2>
+        <div class="category-list">
+          <a href="#">Ангиография сосудов</a>
+          <a href="#">Аритмология</a>
+          <a href="#">Замена клапана сердца</a>
+          <a href="#">Кардиолог на дом</a>
+          <a href="#">Кардиология детская</a>
+          <a href="#">Кардиохирургия</a>
+          <a href="#">Коронарография</a>
+          <a href="#">Шунтирование</a>
+        </div>
+      </section>
+
+      <section class="results">
+        <aside class="filters">
+          <h2>Фильтры</h2>
+          <label>Район
+            <select>
+              <option>Все районы</option>
+              <option>Алмазарский район</option>
+              <option>Мирзо-Улугбекский район</option>
+              <option>Юнусабадский район</option>
+              <option>Яшнабадский район</option>
+            </select>
+          </label>
+          <label>Пол врача
+            <select>
+              <option>Любой</option>
+              <option>Мужской</option>
+              <option>Женский</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox"> Работает сегодня</label>
+          <label class="check"><input type="checkbox"> Возможна запись онлайн</label>
+        </aside>
+
+        <div class="results-list">
+          <div class="results-toolbar">
+            <strong>Список клиник и врачей</strong>
+            <span>Показано 1–19 из 371</span>
+            <button type="button" class="sort-button">Сортировать: популярные <span>⌄</span></button>
+          </div>
+
+          <article class="clinic-card">
+            <div class="clinic-photo">
+              <img src="https://clinics.uz/components/com_mtree/img/listings/s/x5379.jpg.pagespeed.ic.w6agcItWRl.jpg" alt="AKFA MEDLINE">
+            </div>
+            <div class="clinic-main">
+              <div class="clinic-heading">
+                <div>
+                  <h2><a href="#">AKFA MEDLINE</a></h2>
+                  <p class="clinic-kind">Частная клиника</p>
+                </div>
+                <div class="rating"><b>5.0</b><span>★</span> <a href="#">3 отзывa</a></div>
+              </div>
+              <p class="address">ул. КИЧИК ХАЛКА ЙУЛИ, 5 А, Алмазарский район, Ташкент</p>
+              <p class="metro">Беруни</p>
+              <p class="phone"><a href="tel:+998712033003">+998-71-203-30-03</a></p>
+              <p class="hours">Пн–пт 08:30–17:00 · Сб 08:30–14:00</p>
+
+              <div class="doctors">
+                <h3>Врачи</h3>
+                <div class="doctor-list">
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-one">СИ</span>
+                    <span><strong>Сабиров Сардорбек Илхомбаевич</strong><small>Интервенционный кардиолог</small></span>
+                  </a>
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-two">СА</span>
+                    <span><strong>Сабиров Аскар Уктамович</strong><small>Электрофизиолог, аритмолог</small></span>
+                  </a>
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-three">ТБ</span>
+                    <span><strong>Таджикулов Бобир Хасанович</strong><small>Кардиолог</small></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <a class="details-button" href="#">Подробнее →</a>
+          </article>
+
+          <article class="clinic-card">
+            <div class="clinic-photo">
+              <img src="https://clinics.uz/components/com_mtree/img/listings/s/x6168.jpg.pagespeed.ic.Sw_hDtrc4F.jpg" alt="Ziyo Medline">
+            </div>
+            <div class="clinic-main">
+              <div class="clinic-heading">
+                <div>
+                  <h2><a href="#">Ziyo Medline</a></h2>
+                  <p class="clinic-kind">Частная клиника</p>
+                </div>
+                <div class="rating"><b>5.0</b><span>★</span> <a href="#">20 отзывов</a></div>
+              </div>
+              <p class="address">ул. Паркент, дом 131, Мирзо-Улугбекский район, Ташкент</p>
+              <p class="metro">Паркентский рынок</p>
+              <p class="phone"><a href="tel:+998781132789">+998-78-113-27-89</a></p>
+              <p class="hours">Пн–Сб 08:00–20:00 · Круглосуточно: ЛОР, педиатр, УЗИ</p>
+
+              <div class="doctors">
+                <h3>Врачи</h3>
+                <div class="doctor-list">
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-four">АМ</span>
+                    <span><strong>Абдумуталова Манзура Абдулазизовна</strong><small>Терапевт, кардиолог</small></span>
+                  </a>
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-five">ИФ</span>
+                    <span><strong>Ибрагимова Феруза Юсуповна</strong><small>Кардиолог · стаж 30 лет</small></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <a class="details-button" href="#">Подробнее →</a>
+          </article>
+
+          <article class="clinic-card">
+            <div class="clinic-photo">
+              <img src="https://clinics.uz/components/com_mtree/img/listings/s/x5382.jpg.pagespeed.ic.cCv5Y2lGgy.jpg" alt="MDS Servis">
+            </div>
+            <div class="clinic-main">
+              <div class="clinic-heading">
+                <div>
+                  <h2><a href="#">MDS Servis</a></h2>
+                  <p class="clinic-kind">Частная клиника</p>
+                </div>
+                <div class="rating"><b>5.0</b><span>★</span> <a href="#">45 отзывов</a></div>
+              </div>
+              <p class="address">ул. Боткина, дом 110/3, Яшнабадский район, Ташкент</p>
+              <p class="metro">Боткино</p>
+              <p class="phone"><a href="tel:+998781132562">+998-78-113-25-62</a></p>
+              <p class="hours">Пн–Сб 08:30–17:00 · Радиология 24/7</p>
+              <div class="doctors">
+                <h3>Врачи</h3>
+                <div class="doctor-list">
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-six">МВ</span>
+                    <span><strong>Мясник Владимир Борисович</strong><small>Кардиолог · стаж 34 года</small></span>
+                  </a>
+                  <a class="doctor" href="#">
+                    <span class="doctor-avatar avatar-seven">ИИ</span>
+                    <span><strong>Исламов Исламбек Ойбекович</strong><small>Кардиолог</small></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <a class="details-button" href="#">Подробнее →</a>
+          </article>
+
+          <nav class="pagination" aria-label="Страницы">
+            <a class="disabled" href="#">‹</a>
+            <a class="current" href="#">1</a>
+            <a href="#">2</a><a href="#">3</a><a href="#">4</a><a href="#">5</a><span>…</span><a href="#">20</a><a href="#">›</a>
+          </nav>
+        </div>
+      </section>
     </div>
-
-    <section class="section" id="men-haqimda">
-      <div class="about-grid wrap">
-        <div class="about-stamp">
-          <img class="about-photo" src="img/pa1na-model-1.jpg" alt="Ko‘k ustki kiyimdagi model" loading="lazy">
-          <span class="about-badge">OWN YOUR LOOK</span>
-        </div>
-        <div class="about-copy">
-          <p class="eyebrow">Do‘kon haqida</p>
-          <h3>Ko‘rinishing bilan kayfiyatingni ayt.</h3>
-          <p>_pa1na — rang, jilo va o‘ziga ishonchni sevuvchilar uchun kiyim do‘koni. O‘zingga yoqqan obrazni tanla va ko‘chaga o‘z qoidang bilan chiq.</p>
-          <p>Har kuni oddiy ko‘rinish shart emas. Bugun sening sahnang — sening uslubing.</p>
-          <div class="tags" aria-label="Do‘kon uslubi">
-            <span class="tag">BOLD LOOKS</span>
-            <span class="tag">PINK ENERGY</span>
-            <span class="tag">MAIN CHARACTER</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section services" id="xizmatlar">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">The _pa1na attitude</p>
-          <h2>Ko‘zga tashlan. O‘zing bo‘l.</h2>
-          <p>Jasur ranglar va jozibali obrazlar — sen uchun.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <img class="service-photo" src="img/style-dailywear.jpg" alt="Qizil svitshotli kundalik obrazdagi model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">01</span>
-            <h3>Kundalik kiyimlar</h3>
-            <p>Ko‘chaga chiqqanda hamma ko‘radigan obrazlar.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-ideas.jpg" alt="Yashil zamonaviy ustki kiyimdagi model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">02</span>
-            <h3>Uslub g‘oyalari</h3>
-            <p>O‘z qoidangni yarat, boshqalarnikiga ergashma.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-collection.jpg" alt="Xarid sumkalari bilan bordo kurtkali obraz" loading="lazy">
-            <span class="service-icon" aria-hidden="true">03</span>
-            <h3>Yangi kolleksiya</h3>
-            <p>Yangi kiyimlar, yangi kayfiyat, yangi sen.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-streetwear.jpg" alt="Qora futbolka va jinsi kiyimdagi streetwear model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">04</span>
-            <h3>Streetwear</h3>
-            <p>Erkin qatlamlar va dadil ko‘cha kayfiyati.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-minimal.jpg" alt="Oq minimal kombinezondagi model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">05</span>
-            <h3>Minimal chic</h3>
-            <p>Sodda ranglar, toza chiziqlar va nafis ko‘rinish.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-old-money.jpg" alt="Bej palto va nafis ko‘ylakdagi klassik obraz" loading="lazy">
-            <span class="service-icon" aria-hidden="true">06</span>
-            <h3>Old money</h3>
-            <p>Klassik kayfiyat va didli detallar.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-sport-glam.jpg" alt="Moviy sport kiyimidagi model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">07</span>
-            <h3>Sport glam</h3>
-            <p>Qulay sport uslubi va yorqin aksentlar.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-y2k.jpg" alt="Ko‘k jinsi kurtka, 2000-yillar uslubi" loading="lazy">
-            <span class="service-icon" aria-hidden="true">08</span>
-            <h3>Y2K vibe</h3>
-            <p>2000-yillar ruhi, rang-barang va dadil obrazlar.</p>
-          </article>
-          <article class="service-card">
-            <img class="service-photo" src="img/style-night-glam.jpg" alt="Uzun qizil kechki ko‘ylakdagi model" loading="lazy">
-            <span class="service-icon" aria-hidden="true">09</span>
-            <h3>Night glam</h3>
-            <p>Kechki tadbirlar uchun jozibali ko‘rinish.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="ishlarim">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Yangi vibe</p>
-          <h2>Sen kirgan joyda — fashion.</h2>
-          <p>Ko‘zing tushgan obrazni tanla. Kolleksiya va narxlarni do‘kondan bilib oling.</p>
-        </div>
-        <div class="work-grid">
-          <article class="work-card">
-            <div class="product-visual">
-              <span class="product-label">Kundalik glam</span>
-              <img src="img/pa1na-model-3.jpg" alt="Sariq sport uslubidagi kiyimdagi model" loading="lazy">
-            </div>
-            <div class="work-info"><h3>Kundalik glam</h3><p>Oddiy kun uchun noodatiy obraz</p></div>
-          </article>
-          <article class="work-card">
-            <div class="product-visual lilac">
-              <span class="product-label">Gul kayfiyati</span>
-              <img src="img/pa1na-model-4.jpg" alt="Gul naqshli ko‘ylakdagi model" loading="lazy">
-            </div>
-            <div class="work-info"><h3>Gul naqshli ko‘ylaklar</h3><p>Romantik, lekin zerikarli emas</p></div>
-          </article>
-          <article class="work-card">
-            <div class="product-visual mauve">
-              <span class="product-label">Street icon</span>
-              <img src="img/pa1na-model-2.jpg" alt="Ko‘cha modasidagi obraz" loading="lazy">
-            </div>
-            <div class="work-info"><h3>Street style</h3><p>O‘z uslubingni ko‘rsat</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="boglanish">
-      <div class="contact-inner wrap">
-        <div class="contact-copy">
-          <p class="eyebrow">Yangiliklarni o‘tkazib yuborma</p>
-          <h2>Yangi looklar birinchi bo‘lib senga.</h2>
-          <p>Emailing yoki telefon raqamingni qoldir — do‘kon yangiliklari uchun.</p>
-        </div>
-        <form class="contact-form" id="contact-form" aria-label="_pa1na yangiliklariga yozilish" novalidate>
-          <label for="contact-email">Email
-            <input id="contact-email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
-          </label>
-          <label for="contact-phone">Telefon raqami
-            <input id="contact-phone" name="phone" type="tel" placeholder="+998 __ ___ __ __" autocomplete="tel">
-          </label>
-          <div class="contact-channel">
-            <span>Telegram kanalimiz</span>
-            <a href="https://t.me/_pa1na" target="_blank" rel="noopener noreferrer" aria-label="Telegram kanalimiz: @_pa1na">
-              <span>@_pa1na</span><span aria-hidden="true">↗</span>
-            </a>
-          </div>
-          <button class="button" type="submit">Yuborish <span aria-hidden="true">↗</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-
   </main>
-
-  <footer class="footer">
-    <div class="footer-inner wrap">
-      <p>© <span id="year">2026</span> _pa1na kiyim do‘koni.</p>
-      <p><a href="https://unsplash.com/license" target="_blank" rel="noreferrer">Foto: Unsplash</a> · <a href="#bosh-sahifa">Yuqoriga qaytish ↑</a></p>
-    </div>
-  </footer>
 
   <script>
     const menuButton = document.querySelector(".menu-button");
-    const navLinks = document.querySelector(".nav-links");
-    const contactForm = document.querySelector("#contact-form");
-    const formStatus = document.querySelector("#form-status");
-    const shopRecipient = "";
-
+    const nav = document.querySelector(".main-nav");
     menuButton.addEventListener("click", () => {
-      const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-      menuButton.setAttribute("aria-expanded", String(!isOpen));
-      menuButton.setAttribute("aria-label", isOpen ? "Menyuni ochish" : "Menyuni yopish");
-      navLinks.classList.toggle("open", !isOpen);
+      const open = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!open));
+      nav.classList.toggle("open", !open);
     });
-
-    navLinks.addEventListener("click", (event) => {
-      if (event.target.closest("a")) {
-        navLinks.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Menyuni ochish");
-      }
-    });
-
-    contactForm.addEventListener("input", () => {
-      formStatus.textContent = "";
-      formStatus.removeAttribute("data-state");
-    });
-
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const email = contactForm.elements.email.value.trim();
-      const phone = contactForm.elements.phone.value.trim();
-      formStatus.dataset.state = "error";
-
-      if (!email && !phone) {
-        formStatus.textContent = "Davom etish uchun email yoki telefon raqamingizni kiriting.";
-        return;
-      }
-
-      if (email && !contactForm.elements.email.checkValidity()) {
-        formStatus.textContent = "Email manzilini to‘g‘ri formatda kiriting.";
-        contactForm.elements.email.focus();
-        return;
-      }
-
-      if (!shopRecipient) {
-        formStatus.textContent = "Ma’lumot yuborish uchun do‘konning qabul qiluvchi email manzili hali kiritilmagan.";
-        return;
-      }
-
-      const subject = encodeURIComponent("_pa1na do‘konidan yangiliklar");
-      const body = encodeURIComponent(`Email: ${email || "kiritilmagan"}\nTelefon: ${phone || "kiritilmagan"}`);
-      window.location.href = `mailto:${shopRecipient}?subject=${subject}&body=${body}`;
-      formStatus.dataset.state = "";
-      formStatus.textContent = "Email ilovasida qoralama ochildi. Yuborish uchun email ilovasida tasdiqlang.";
-    });
-
-    document.querySelector("#year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
