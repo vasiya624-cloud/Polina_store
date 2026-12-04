@@ -36,7 +36,7 @@ jobs:
       - name: Assemble published sites
         run: |
           mkdir -p public/portfolio public/kardiologiya/css public/kardiologiya/img public/klinika/css
-          cp portfolio/index.html portfolio/style.css public/portfolio/
+          cp portfolio/index.html portfolio/style.css portfolio/loyiha-hisoboti.pdf public/portfolio/
           cp kardiologiya/index.html public/kardiologiya/
           cp kardiologiya/css/style.css public/kardiologiya/css/
           cp kardiologiya/img/nur-cardio-mark.svg public/kardiologiya/img/
